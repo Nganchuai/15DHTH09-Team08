@@ -1,0 +1,4 @@
+﻿,Accuracy_mean,Accuracy_std,F1_mean,F1_std,Time_sec
+Logistic Regression,0.8137,0.0149,0.8087,0.0146,2.9212
+Random Forest,0.9322,0.0136,0.9314,0.014,3.4516
+SVM (RBF),0.9144,0.0126,0.9131,0.0133,6.5626
