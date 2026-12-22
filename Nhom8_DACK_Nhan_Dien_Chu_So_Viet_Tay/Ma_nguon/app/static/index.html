@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DA-10: Chữ số viết tay, máy đọc chữ người như thế nào?</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="dau-trang">
+    <h1>Chữ số viết tay: máy đọc chữ người như thế nào?</h1>
+    <p class="phu-de">SVD cắt cụt riêng cho từng chữ số, so với PCA chung</p>
+    <nav class="dieu-huong" aria-label="Sáu màn hình của ứng dụng">
+      <a class="tab" href="#man1" data-man="man1">1. Tổng quan và dữ liệu</a>
+      <a class="tab" href="#man2" data-man="man2">2. Thử mô hình</a>
+      <a class="tab" href="#man3" data-man="man3">3. Huấn luyện</a>
+      <a class="tab" href="#man4" data-man="man4">4. Giảm chiều</a>
+      <a class="tab" href="#man5" data-man="man5">5. So sánh và kết quả</a>
+      <a class="tab" href="#man6" data-man="man6">6. Vẽ chữ số</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Màn hình 1: tổng quan bài toán và dữ liệu ===== -->
+    <section id="man1" class="man-hinh" aria-labelledby="t-man1">
+      <h2 id="t-man1">Tổng quan bài toán và dữ liệu</h2>
+
+      <div class="luoi-3">
+        <article class="the">
+          <h3>Bài toán</h3>
+          <p>Nhận dạng 10 chữ số viết tay (0 đến 9) từ ảnh xám 28×28 điểm ảnh. Cách quen thuộc là chạy PCA một lần cho toàn bộ dữ liệu rồi phân lớp. Đề tài này làm khác: dựng một <strong>không gian con riêng cho từng chữ số</strong> bằng SVD, rồi xếp ảnh mới vào chữ số nào dựng lại nó với sai số nhỏ nhất.</p>
+        </article>
+        <article class="the">
+          <h3>Nguồn dữ liệu</h3>
+          <p>MNIST, tải từ OpenML (<code>mnist_784</code>, version 1): 70.000 ảnh, mỗi ảnh 784 điểm ảnh và một nhãn. Dùng đúng cách chia chuẩn: 60.000 ảnh huấn luyện, 10.000 ảnh kiểm tra, tách thêm một phần kiểm định từ tập huấn luyện để chọn k.</p>
+        </article>
+        <article class="the">
+          <h3>Câu hỏi nghiên cứu</h3>
+          <p>Cách này thắng hay thua PCA chung? Mỗi chữ số cần bao nhiêu chiều là đủ? Có phải mọi chữ số đều cần số chiều như nhau không? Kèm theo: gom cụm k-means có tách đôi chữ số 1 và gộp chữ số 4 với 9 không?</p>
+        </article>
+      </div>
+
+      <article class="the">
+        <h3>Bảng kiểm kê dữ liệu</h3>
+        <div class="trang-thai" id="tt-thong-ke" role="status" aria-live="polite"></div>
+        <div class="cuon-ngang"><table class="bang" id="bang-kiem-ke">
+          <caption class="chi-doc-man-hinh">Bảng kiểm kê dữ liệu MNIST</caption>
+          <thead><tr><th scope="col">Mục</th><th scope="col">Giá trị</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </article>
+
+      <article class="the">
+        <h3>Phân bố lớp</h3>
+        <div id="bieu-do-phan-bo" class="bieu-do" role="img" aria-label="Biểu đồ cột số ảnh mỗi chữ số theo tập huấn luyện, kiểm định, kiểm tra"></div>
+      </article>
+
+      <article class="the">
+        <h3>Quy trình xử lý</h3>
+        <ol class="quy-trinh">
+          <li>Nạp MNIST<br><small>70.000 ảnh × 784</small></li>
+          <li>Chia dữ liệu<br><small>huấn luyện / kiểm định / kiểm tra</small></li>
+          <li>SVD cắt cụt riêng từng chữ số<br><small>cơ sở k chiều cho mỗi lớp</small></li>
+          <li>Chiếu ảnh mới lên 10 không gian con<br><small>tính 10 sai số dựng lại</small></li>
+          <li>Chọn sai số nhỏ nhất<br><small>đó là chữ số dự đoán</small></li>
+        </ol>
+      </article>
+
+      <article class="the">
+        <h3>Mẫu thật từ tập huấn luyện</h3>
+        <p class="phu">Mỗi ảnh hiện kèm nhãn đúng. Bấm “784 giá trị” để xem đủ mọi điểm ảnh (số nguyên 0 đến 255).</p>
+        <div class="hang-nut"><button type="button" id="nut-mau-khac" class="nut">Lấy mẫu khác</button></div>
+        <div class="trang-thai" id="tt-mau" role="status" aria-live="polite"></div>
+        <div id="luoi-mau" class="luoi-mau"></div>
+      </article>
+    </section>
+
+    <!-- ===== Các màn hình còn lại: khung chờ ===== -->
+    <section id="man2" class="man-hinh" hidden aria-labelledby="t-man2">
+      <h2 id="t-man2">Thử mô hình trực tiếp</h2>
+      <p class="phu">Đưa vào một mẫu, chọn một hay nhiều mô hình rồi so sánh dự đoán, độ tin cậy và thời gian suy luận cạnh nhau.</p>
+
+      <div class="luoi-man6">
+        <article class="the">
+          <h3>1. Chọn mẫu đầu vào</h3>
+          <fieldset>
+            <legend>Nguồn mẫu</legend>
+            <label class="chon"><input type="radio" name="nguon-mau" value="kiem-tra" checked> Ảnh thật của tập kiểm tra</label>
+            <label class="chon"><input type="radio" name="nguon-mau" value="nhap"> Tự nhập 784 giá trị điểm ảnh</label>
+            <label class="chon"><input type="radio" name="nguon-mau" value="tai-len"> Tải lên một dòng dữ liệu (.csv hoặc .txt)</label>
+          </fieldset>
+          <div id="khoi-kiem-tra">
+            <div class="hang-nut">
+              <label for="chon-chu-so2">Chữ số</label><select id="chon-chu-so2"></select>
+              <button type="button" id="nut-anh-ngau-nhien" class="nut">Lấy ảnh ngẫu nhiên</button>
+            </div>
+            <div class="hang-nut">
+              <label for="chi-so-kt">Hoặc chỉ số trong tập kiểm tra (0 đến 9999)</label>
+              <input type="number" id="chi-so-kt" min="0" max="9999" value="0">
+              <button type="button" id="nut-theo-chi-so" class="nut nut-phu">Lấy theo chỉ số</button>
+            </div>
+          </div>
+          <div id="khoi-nhap" hidden>
+            <label for="nhap-gia-tri">784 số từ 0 đến 255, cách nhau bằng dấu phẩy hoặc khoảng trắng. Nếu có 785 số thì số đầu là nhãn (như file train.csv của Kaggle).</label>
+            <textarea id="nhap-gia-tri" rows="5" spellcheck="false"></textarea>
+            <div class="hang-nut"><button type="button" id="nut-dung-gia-tri" class="nut">Dùng các giá trị này</button></div>
+          </div>
+          <div id="khoi-tai-len" hidden>
+            <label for="tai-len-tep">Chọn tệp chứa một dòng dữ liệu</label>
+            <input type="file" id="tai-len-tep" accept=".csv,.txt,text/csv,text/plain">
+          </div>
+          <div class="trang-thai" id="tt-mau2" role="status" aria-live="polite"></div>
+          <figure class="hang-3"><canvas id="cv-mau2" class="anh-nho" role="img" aria-label="Mẫu đầu vào 28 nhân 28"></canvas>
+            <figcaption id="cap-mau2">Chưa có mẫu</figcaption></figure>
+        </article>
+
+        <article class="the">
+          <h3>2. Chọn mô hình</h3>
+          <fieldset>
+            <legend>Mô hình (chọn nhiều để so sánh cạnh nhau)</legend>
+            <label class="chon"><input type="checkbox" name="mo-hinh2" value="doan_lop_dong_nhat" checked> <strong>Baseline:</strong> đoán lớp đông nhất</label>
+            <label class="chon"><input type="checkbox" name="mo-hinh2" value="knn_784" checked> <strong>Baseline mạnh:</strong> k-NN trên 784 chiều (scikit-learn)</label>
+            <label class="chon"><input type="checkbox" name="mo-hinh2" value="svd_tung_lop" checked> <strong>Mô hình tự viết:</strong> SVD cắt cụt từng lớp</label>
+            <label class="chon"><input type="checkbox" name="mo-hinh2" value="truncatedsvd_logreg" checked> <strong>Mô hình scikit-learn:</strong> TruncatedSVD + LogReg</label>
+            <label class="chon"><input type="checkbox" name="mo-hinh2" value="pca_chung_tam_lop" checked> <strong>Sau giảm chiều:</strong> PCA chung + tâm lớp (tự viết)</label>
+          </fieldset>
+          <label for="k-man2">Số chiều k (cho SVD từng lớp và PCA chung)</label>
+          <input type="number" id="k-man2" min="1" max="80" value="20">
+          <div class="hang-nut"><button type="button" id="nut-du-doan" class="nut">Dự đoán</button></div>
+          <p class="phu">Độ tin cậy của hai mô hình dựa trên khoảng cách là softmax(−khoảng cách / 0,5) giữa mười lớp, chưa được hiệu chỉnh thành xác suất. Thời gian là của một lần gọi, đã gồm chi phí khởi động, nên khác ms/mẫu đo theo lô ở màn hình 5.</p>
+        </article>
+      </div>
+
+      <article class="the">
+        <h3>3. Kết quả cạnh nhau</h3>
+        <div class="trang-thai" id="tt-du-doan" role="status" aria-live="polite"></div>
+        <div id="luoi-ket-qua" class="luoi-kq"></div>
+      </article>
+    </section>
+    <section id="man3" class="man-hinh" hidden aria-labelledby="t-man3">
+      <h2 id="t-man3">Huấn luyện và đánh giá</h2>
+      <p class="phu">Huấn luyện thử cấu hình nhỏ ngay trong ứng dụng: tối đa 5.000 ảnh huấn luyện, thường xong dưới 30 giây, chạy nền nên trang không bị treo. Mô hình đầy đủ (54.000 ảnh) đã huấn luyện ngoại tuyến. Đánh giá trên tối đa 2.000 ảnh của tập kiểm định.</p>
+
+      <article class="the">
+        <h3>1. Chọn siêu tham số</h3>
+        <form id="form-huan-luyen" onsubmit="return false;">
+          <div class="luoi-k luoi-form">
+            <label>Mô hình
+              <select id="ht-mo-hinh">
+                <option value="svd_tung_lop">SVD cắt cụt từng lớp (tự viết)</option>
+                <option value="pca_chung_tam_lop">PCA chung + tâm lớp (tự viết)</option>
+                <option value="truncatedsvd_logreg">TruncatedSVD + LogReg (scikit-learn)</option>
+                <option value="knn_784">k-NN trên 784 chiều (scikit-learn)</option>
+              </select></label>
+            <label>Số chiều k (1 đến 80)<input type="number" id="ht-k" min="1" max="80" value="20"></label>
+            <label>Số ảnh huấn luyện (100 đến 5.000)<input type="number" id="ht-so-mau" min="100" max="5000" value="3000"></label>
+            <label>Số lần chạy (1 đến 5)<input type="number" id="ht-so-lan" min="1" max="5" value="3"></label>
+            <label>Hạt giống<input type="number" id="ht-hat-giong" min="0" value="20262027"></label>
+          </div>
+          <div class="hang-nut">
+            <button type="button" id="nut-chay" class="nut">Chạy huấn luyện</button>
+            <button type="button" id="nut-dung" class="nut nut-phu" disabled>Dừng</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="the">
+        <h3>2. Tiến độ</h3>
+        <div class="trang-thai" id="tt-huan-luyen" role="status" aria-live="polite"></div>
+        <label for="thanh-tien-do">Tiến độ tổng: <output id="chu-tien-do">0%</output> <span id="buoc-hien-tai"></span></label>
+        <progress id="thanh-tien-do" max="100" value="0">0%</progress>
+        <h4>Nhật ký chạy</h4>
+        <pre id="nhat-ky" class="nhat-ky" tabindex="0" aria-live="off">Chưa chạy.</pre>
+      </article>
+
+      <article class="the" id="khung-ket-qua3" hidden>
+        <h3>3. Kết quả</h3>
+        <p id="tom-tat3" class="ket-luan"></p>
+        <div id="bieu-do-nham-lan" class="bieu-do cao" role="img" aria-label="Ma trận nhầm lẫn 10 nhân 10, di chuột để xem số ảnh"></div>
+        <h4>Precision, recall và F1 theo chữ số</h4>
+        <div class="cuon-ngang"><table class="bang" id="bang-prf">
+          <caption class="chi-doc-man-hinh">Precision, recall, F1 theo từng chữ số</caption>
+          <thead><tr><th scope="col">Chữ số</th><th scope="col">Precision (%)</th><th scope="col">Recall (%)</th><th scope="col">F1 (%)</th><th scope="col">Số ảnh</th></tr></thead>
+          <tbody></tbody></table></div>
+      </article>
+    </section>
+    <section id="man4" class="man-hinh" hidden aria-labelledby="t-man4">
+      <h2 id="t-man4">Phân tích giảm chiều</h2>
+      <p class="phu">Kéo thanh trượt k để xem cả hình lẫn số liệu đổi theo: phương sai giữ lại, độ chính xác đo trực tiếp, ảnh dựng lại và các thành phần chính.</p>
+
+      <article class="the">
+        <label for="thanh-k4"><strong>Số chiều k: <output id="gia-tri-k4">20</output></strong> (từ 1 đến 80)</label>
+        <input type="range" id="thanh-k4" min="1" max="80" value="20">
+        <div class="trang-thai" id="tt-doc-so4" role="status" aria-live="polite"></div>
+        <dl id="doc-so4" class="doc-so"></dl>
+      </article>
+
+      <div class="luoi-man6">
+        <article class="the">
+          <h3>Phân tán 2D của PCA chung</h3>
+          <div class="hang-nut">
+            <label for="chon-truc-x">Trục ngang: thành phần</label><select id="chon-truc-x"></select>
+            <label for="chon-truc-y">Trục dọc: thành phần</label><select id="chon-truc-y"></select>
+          </div>
+          <div class="trang-thai" id="tt-phan-tan" role="status" aria-live="polite"></div>
+          <div id="bieu-do-phan-tan" class="bieu-do" role="img" aria-label="Biểu đồ phân tán 2D của 3.000 ảnh, mỗi chữ số một ký hiệu"></div>
+        </article>
+        <article class="the">
+          <h3>Phương sai và năng lượng tích luỹ</h3>
+          <div class="trang-thai" id="tt-tich-luy" role="status" aria-live="polite"></div>
+          <div id="bieu-do-tich-luy" class="bieu-do" role="img" aria-label="Phương sai tích luỹ của PCA chung và năng lượng tích luỹ của từng chữ số theo k"></div>
+        </article>
+      </div>
+
+      <article class="the">
+        <h3>Đường hiệu năng theo k (tập kiểm định)</h3>
+        <p class="phu">Dải màu là trung bình ± độ lệch chuẩn qua các lần chạy (đọc từ results/). Ký hiệu rời là độ chính xác đo trực tiếp ở đúng k đang chọn (lần chạy 0).</p>
+        <div class="trang-thai" id="tt-hieu-nang" role="status" aria-live="polite"></div>
+        <div id="bieu-do-hieu-nang" class="bieu-do" role="img" aria-label="Độ chính xác theo k của SVD từng lớp và PCA chung"></div>
+      </article>
+
+      <article class="the">
+        <h3>Ảnh dựng lại ở k đang chọn</h3>
+        <div class="hang-nut">
+          <label for="chon-chu-so4">Ảnh kiểm tra của chữ số</label><select id="chon-chu-so4"></select>
+          <button type="button" id="nut-anh4" class="nut">Lấy ảnh khác</button>
+        </div>
+        <div class="trang-thai" id="tt-dung-lai4" role="status" aria-live="polite"></div>
+        <div class="hang-3">
+          <figure><canvas id="cv-goc4" class="anh-nho" role="img" aria-label="Ảnh gốc"></canvas><figcaption>Ảnh gốc</figcaption></figure>
+          <figure><canvas id="cv-pca4" class="anh-nho" role="img" aria-label="Ảnh dựng lại bằng PCA chung"></canvas><figcaption id="cap-pca4">PCA chung</figcaption></figure>
+          <figure><canvas id="cv-svd4" class="anh-nho" role="img" aria-label="Ảnh dựng lại bằng SVD của chính chữ số đó"></canvas><figcaption id="cap-svd4">SVD từng lớp</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="the">
+        <h3>Thành phần chính và trọng số điểm ảnh gốc</h3>
+        <div class="hang-nut">
+          <label for="chon-nguon">Nguồn</label><select id="chon-nguon"></select>
+          <label for="chon-thanh-phan">Thành phần số</label><input type="number" id="chon-thanh-phan" min="1" max="20" value="1">
+        </div>
+        <div class="trang-thai" id="tt-thanh-phan" role="status" aria-live="polite"></div>
+        <div class="hang-3 khong-can-giua">
+          <figure><canvas id="cv-thanh-phan" class="anh-nho" role="img" aria-label="Thành phần chính dạng ảnh 28 nhân 28"></canvas>
+            <figcaption>Đỏ: trọng số dương, xanh: âm</figcaption></figure>
+          <div class="cuon-ngang"><table class="bang" id="bang-trong-so">
+            <caption id="cap-trong-so">Mười điểm ảnh gốc có trọng số lớn nhất</caption>
+            <thead><tr><th scope="col">Điểm ảnh</th><th scope="col">Hàng</th><th scope="col">Cột</th><th scope="col">Trọng số</th></tr></thead>
+            <tbody></tbody></table></div>
+        </div>
+      </article>
+    </section>
+    <section id="man5" class="man-hinh" hidden aria-labelledby="t-man5">
+      <h2 id="t-man5">So sánh và kết quả</h2>
+      <p class="phu" id="chu-thich-man5">Số liệu đọc từ results/ đã tính sẵn, không tính lại.</p>
+      <div class="hang-nut">
+        <fieldset class="ngang"><legend>Tập đánh giá</legend>
+          <label class="chon"><input type="radio" name="tap5" value="acc_kiem_tra" checked> Tập kiểm tra</label>
+          <label class="chon"><input type="radio" name="tap5" value="acc_kiem_dinh"> Tập kiểm định</label>
+        </fieldset>
+        <a class="nut" id="nut-tai-csv" href="/api/results/csv" download="ket_qua_da10.csv">Tải bảng về CSV</a>
+      </div>
+      <div class="trang-thai" id="tt-man5" role="status" aria-live="polite"></div>
+
+      <article class="the">
+        <h3>Bảng kết quả</h3>
+        <p class="phu">Bấm tiêu đề cột để sắp xếp. Dấu ✓ là cấu hình chính (k chọn trên tập kiểm định).</p>
+        <div class="cuon-ngang"><table class="bang" id="bang-ket-qua">
+          <caption class="chi-doc-man-hinh">Bảng so sánh các mô hình</caption>
+          <thead><tr id="hang-tieu-de5"></tr></thead><tbody></tbody></table></div>
+      </article>
+      <article class="the">
+        <h3>Độ chính xác các mô hình (thanh sai số là độ lệch chuẩn)</h3>
+        <div id="bieu-do-cot" class="bieu-do cao" role="img" aria-label="Biểu đồ cột ngang độ chính xác các mô hình kèm thanh sai số"></div>
+      </article>
+      <article class="the">
+        <h3>Độ chính xác theo k (dải = trung bình ± độ lệch chuẩn)</h3>
+        <div id="bieu-do-duong-k" class="bieu-do" role="img" aria-label="Độ chính xác theo k của SVD từng lớp và PCA chung kèm dải sai số"></div>
+      </article>
+    </section>
+    <section id="man6" class="man-hinh" hidden aria-labelledby="t-man6">
+      <h2 id="t-man6">Vẽ chữ số và mười ảnh dựng lại</h2>
+      <p class="phu">Vẽ một chữ số lớn (gần kín ô) bằng chuột hoặc ngón tay, hoặc lấy một ảnh thật của tập kiểm tra. Ứng dụng chiếu ảnh vào cả mười không gian con và hiện mười ảnh dựng lại kèm sai số. Ảnh có sai số nhỏ nhất được đóng khung: đó là dự đoán.</p>
+
+      <div class="luoi-man6">
+        <article class="the">
+          <h3>1. Vẽ hoặc chọn ảnh</h3>
+          <canvas id="o-ve" width="280" height="280" role="img" aria-label="Ô vẽ chữ số bằng chuột hoặc ngón tay"></canvas>
+          <div class="hang-nut">
+            <button type="button" id="nut-xoa" class="nut nut-phu">Xóa</button>
+            <label for="chon-chu-so">Ảnh kiểm tra của chữ số</label>
+            <select id="chon-chu-so"></select>
+            <button type="button" id="nut-anh-kiem-tra" class="nut">Lấy ảnh</button>
+          </div>
+          <p class="phu">Mô hình nhìn thấy (28×28 điểm ảnh, đã căn giữa theo khối tâm):</p>
+          <canvas id="anh-vao" class="anh-nho" role="img" aria-label="Ảnh 28 nhân 28 mà mô hình nhận được"></canvas>
+        </article>
+
+        <article class="the">
+          <h3>2. Điều khiển</h3>
+          <fieldset>
+            <legend>Cách tiếp cận</legend>
+            <label class="chon"><input type="radio" name="che-do" value="svd_tung_lop" checked> SVD cắt cụt riêng từng chữ số (đề tài)</label>
+            <label class="chon"><input type="radio" name="che-do" value="pca_chung"> PCA chung + tâm lớp gần nhất (đối chiếu)</label>
+          </fieldset>
+          <label for="thanh-k">Số chiều k chung: <output id="gia-tri-k">20</output> (từ 1 đến 80)</label>
+          <input type="range" id="thanh-k" min="1" max="80" value="20">
+          <p class="phu">Kéo k xuống thì ảnh dựng lại nhoè và các sai số xích lại gần nhau.</p>
+          <details id="khoi-k-rieng">
+            <summary>Đặt k riêng cho từng chữ số</summary>
+            <label class="chon"><input type="checkbox" id="dung-k-rieng"> Dùng k riêng (thay cho k chung, chỉ áp dụng cho SVD từng lớp)</label>
+            <div id="o-k-rieng" class="luoi-k"></div>
+            <div class="hang-nut">
+              <button type="button" id="nut-k-nang-luong" class="nut nut-phu">Điền k theo 90% năng lượng (kết quả thí nghiệm)</button>
+              <button type="button" id="nut-do-chinh-xac" class="nut">Tính độ chính xác</button>
+            </div>
+            <div class="trang-thai" id="tt-do-chinh-xac" role="status" aria-live="polite"></div>
+            <div id="kq-do-chinh-xac"></div>
+          </details>
+        </article>
+      </div>
+
+      <article class="the">
+        <h3>3. Mười ảnh dựng lại</h3>
+        <div class="trang-thai" id="tt-dung-lai" role="status" aria-live="polite"></div>
+        <p id="ket-luan-du-doan" class="ket-luan" aria-live="polite"></p>
+        <div id="hang-dung-lai" class="hang-10"></div>
+        <div id="khung-pca-chung" class="khung-pca" hidden>
+          <canvas id="anh-pca-chung" class="anh-nho" role="img" aria-label="Ảnh của bạn dựng lại từ PCA chung"></canvas>
+          <p class="phu">Ảnh của bạn dựng lại từ k thành phần PCA chung. Mười ảnh ở trên là mười tâm lớp dựng lại từ cùng k thành phần; số dưới mỗi ảnh là khoảng cách trong không gian PCA.</p>
+        </div>
+      </article>
+
+      <article class="the">
+        <h3>4. Véc-tơ kỳ dị đầu của một chữ số</h3>
+        <p class="phu">Mỗi véc-tơ là một ảnh 28×28. Đỏ là trọng số dương, xanh là trọng số âm (dấu của véc-tơ riêng là tuỳ ý). Véc-tơ đầu thường giống ảnh trung bình của chữ số, các véc-tơ sau mô tả cách chữ số biến dạng (độ nghiêng, độ dày nét).</p>
+        <div class="hang-nut"><label for="chon-vec">Chữ số</label> <select id="chon-vec"></select></div>
+        <div class="trang-thai" id="tt-vec" role="status" aria-live="polite"></div>
+        <div id="hang-vec" class="hang-6"></div>
+      </article>
+
+      <article class="the">
+        <h3>5. Phổ giá trị kỳ dị của mười chữ số</h3>
+        <div class="trang-thai" id="tt-pho" role="status" aria-live="polite"></div>
+        <div id="bieu-do-pho" class="bieu-do" role="img" aria-label="Phổ giá trị kỳ dị của mười chữ số, thang log"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="chan-trang">Đề tài đồ án kết thúc học phần, 15DHTH09 · DA-10</footer>
+
+  <!-- Thư viện biểu đồ TẢI VỀ để trong static/js/, không dùng CDN (xem README_APP.md) -->
+  <script src="/static/js/plotly.min.js"></script>
+  <script src="/static/js/canvas.js"></script>
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

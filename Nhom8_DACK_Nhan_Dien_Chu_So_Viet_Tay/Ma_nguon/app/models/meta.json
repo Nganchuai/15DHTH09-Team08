@@ -1,0 +1,11 @@
+{
+  "hat_giong": 20262027,
+  "so_anh_huan_luyen": 54000,
+  "k_toi_da": 80,
+  "k_mac_dinh": 20,
+  "logreg": {
+    "k": 200,
+    "C": 0.1
+  },
+  "knn_so_lang_gieng": 1
+}

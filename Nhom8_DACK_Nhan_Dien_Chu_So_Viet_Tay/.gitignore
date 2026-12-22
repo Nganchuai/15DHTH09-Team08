@@ -1,0 +1,12 @@
+# Tệp tạm, không đưa lên GitHub
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+
+# Video goc qua lon (>100MB), chi dua ban da ghep len GitHub
+Video/*
+!Video/Video_BaoCao_CuoiKy_Nhom8.mp4
