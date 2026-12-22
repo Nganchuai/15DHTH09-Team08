@@ -1,0 +1,5 @@
+﻿mo_hinh,F1macro_CV_tb,F1macro_CV_dlc,F1macro_train_CV,Acc_CV_tb,Acc_CV_dlc,AUC_CV_tb,AUC_CV_dlc,F1macro_test,Acc_test,BalAcc_test,AUC_test,tg_huan_luyen_ms
+Dummy (luôn đoán nhãn 1),0.4134,0.0013,0.4134,0.7048,0.0037,0.5,0.0,0.4136,0.7053,0.5,0.5,6.2159
+Hồi quy logistic,0.6443,0.0683,0.6535,0.6544,0.073,0.7389,0.0839,0.6928,0.7158,0.7257,0.8049,11.5377
+Rừng ngẫu nhiên (mặc định),0.6016,0.0983,1.0,0.6596,0.0835,0.6996,0.1009,0.6103,0.6632,0.6157,0.787,331.1977
+Rừng ngẫu nhiên (max_depth=5),0.6549,0.0586,0.7873,0.6755,0.0578,0.7293,0.0932,0.6794,0.7158,0.6946,0.8076,312.9198

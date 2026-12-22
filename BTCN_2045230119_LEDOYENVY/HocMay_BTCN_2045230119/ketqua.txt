@@ -1,0 +1,175 @@
+So hang, so cot: (3037, 30)
+PurchDate                              int64
+Auction                               object
+VehYear                                int64
+Make                                  object
+Trim                                  object
+SubModel                              object
+Color                                 object
+Transmission                          object
+WheelTypeID                          float64
+VehOdo                                 int64
+Nationality                           object
+Size                                  object
+TopThreeAmericanName                  object
+MMRAcquisitionAuctionAveragePrice    float64
+MMRAcquisitionAuctionCleanPrice      float64
+MMRAcquisitionRetailAveragePrice     float64
+MMRAcquisitonRetailCleanPrice        float64
+MMRCurrentAuctionAveragePrice        float64
+MMRCurrentAuctionCleanPrice          float64
+MMRCurrentRetailAveragePrice         float64
+MMRCurrentRetailCleanPrice           float64
+PRIMEUNIT                             object
+AUCGUART                              object
+BYRNO                                  int64
+VNZIP1                                 int64
+VNST                                  object
+VehBCost                             float64
+IsOnlineSale                         float64
+WarrantyCost                           int64
+nhan                                   int64
+dtype: object
+                                     dtype  so_o_khuyet  ti_le_khuyet_%  so_gia_tri_khac_nhau      nho_nhat      lon_nhat    trung_binh  do_lech_chuan      trung_vi
+PurchDate                            int64            0            0.00                   481  1.231114e+09  1.293667e+09  1.263709e+09   1.818649e+07  1.264550e+09
+Auction                             object            0            0.00                     3           NaN           NaN           NaN            NaN           NaN
+VehYear                              int64            0            0.00                     9  2.001000e+03  2.009000e+03  2.005344e+03   1.756141e+00  2.005000e+03
+Make                                object            0            0.00                    29           NaN           NaN           NaN            NaN           NaN
+Trim                                object          106            3.49                    87           NaN           NaN           NaN            NaN           NaN
+SubModel                            object            0            0.00                   356           NaN           NaN           NaN            NaN           NaN
+Color                               object            0            0.00                    16           NaN           NaN           NaN            NaN           NaN
+Transmission                        object            0            0.00                     2           NaN           NaN           NaN            NaN           NaN
+WheelTypeID                        float64          256            8.43                     3  1.000000e+00  3.000000e+00  1.496584e+00   5.205205e-01  1.000000e+00
+VehOdo                               int64            0            0.00                  2922  2.473500e+04  1.136170e+05  7.134478e+04   1.465909e+04  7.318700e+04
+Nationality                         object            0            0.00                     4           NaN           NaN           NaN            NaN           NaN
+Size                                object            0            0.00                    12           NaN           NaN           NaN            NaN           NaN
+TopThreeAmericanName                object            0            0.00                     4           NaN           NaN           NaN            NaN           NaN
+MMRAcquisitionAuctionAveragePrice  float64            2            0.07                  2341  0.000000e+00  1.717800e+04  6.069408e+03   2.421123e+03  6.070000e+03
+MMRAcquisitionAuctionCleanPrice    float64            2            0.07                  2372  0.000000e+00  1.892800e+04  7.302071e+03   2.674643e+03  7.272000e+03
+MMRAcquisitionRetailAveragePrice   float64            2            0.07                  2411  0.000000e+00  2.225300e+04  8.465179e+03   3.114805e+03  8.419000e+03
+MMRAcquisitonRetailCleanPrice      float64          138            4.54                  2332  0.000000e+00  2.445000e+04  9.802912e+03   3.324605e+03  9.725000e+03
+MMRCurrentAuctionAveragePrice      float64           13            0.43                  2338  0.000000e+00  1.712800e+04  6.047647e+03   2.387287e+03  5.972000e+03
+MMRCurrentAuctionCleanPrice        float64           13            0.43                  2386  0.000000e+00  1.131488e+05  7.736500e+03   6.036726e+03  7.225000e+03
+MMRCurrentRetailAveragePrice       float64           13            0.43                  2438  0.000000e+00  2.083100e+04  8.713009e+03   3.088980e+03  8.649000e+03
+MMRCurrentRetailCleanPrice         float64           13            0.43                  2446  0.000000e+00  2.265500e+04  1.007451e+04   3.310584e+03  1.002150e+04
+PRIMEUNIT                           object         2873           94.60                     2           NaN           NaN           NaN            NaN           NaN
+AUCGUART                            object         2873           94.60                     2           NaN           NaN           NaN            NaN           NaN
+BYRNO                                int64            0            0.00                    57  8.350000e+02  9.976100e+04  2.697291e+04   2.597215e+04  1.966200e+04
+VNZIP1                               int64            0            0.00                   134  2.764000e+03  9.806400e+04  5.742010e+04   2.637940e+04  7.310800e+04
+VNST                                object            0            0.00                    35           NaN           NaN           NaN            NaN           NaN
+VehBCost                           float64            5            0.16                  1081  2.230000e+03  1.200000e+04  6.675969e+03   1.711493e+03  6.642500e+03
+IsOnlineSale                       float64          236            7.77                     2  0.000000e+00  1.000000e+00  2.284898e-02   1.494486e-01  0.000000e+00
+WarrantyCost                         int64            0            0.00                   202  4.620000e+02  6.192000e+03  1.275606e+03   5.854901e+02  1.215000e+03
+nhan                                 int64            0            0.00                     2  0.000000e+00  1.000000e+00  1.221600e-01   3.275245e-01  0.000000e+00
+Tong o khuyet: 6545
+Ban ghi trung lap hoan toan: 37
+                                  cot  ngoai_lai_IQR  ngoai_lai_z>3        so_sanh
+0                           PurchDate              0              0  cung ket luan
+1                             VehYear              0              0  cung ket luan
+2                         WheelTypeID              0              0  cung ket luan
+3                              VehOdo             10              4  cung ket luan
+4   MMRAcquisitionAuctionAveragePrice             20             17  cung ket luan
+5     MMRAcquisitionAuctionCleanPrice             28             17  cung ket luan
+6    MMRAcquisitionRetailAveragePrice             11              8  cung ket luan
+7       MMRAcquisitonRetailCleanPrice             48              6  cung ket luan
+8       MMRCurrentAuctionAveragePrice             21             16  cung ket luan
+9         MMRCurrentAuctionCleanPrice             73             22  cung ket luan
+10       MMRCurrentRetailAveragePrice              8              5  cung ket luan
+11         MMRCurrentRetailCleanPrice             34             28  cung ket luan
+12                              BYRNO            925              0  khac ket luan
+13                             VNZIP1              0              0  cung ket luan
+14                           VehBCost              7              3  cung ket luan
+15                       WarrantyCost             41             29  cung ket luan
+Cot bo: ['PRIMEUNIT', 'AUCGUART', 'VNST', 'VNZIP1'] | So hang con lai: 3000
+Cap tuong quan manh |r|>0.7:
+ MMRAcquisitionRetailAveragePrice   MMRAcquisitonRetailCleanPrice       0.990622
+MMRAcquisitionAuctionAveragePrice  MMRAcquisitionAuctionCleanPrice     0.990388
+MMRCurrentRetailAveragePrice       MMRCurrentRetailCleanPrice          0.989524
+MMRAcquisitionAuctionAveragePrice  MMRCurrentAuctionAveragePrice       0.946318
+MMRAcquisitionAuctionCleanPrice    MMRCurrentAuctionAveragePrice       0.932724
+MMRAcquisitionRetailAveragePrice   MMRCurrentRetailAveragePrice        0.921652
+MMRAcquisitonRetailCleanPrice      MMRCurrentRetailCleanPrice          0.917212
+MMRCurrentAuctionAveragePrice      MMRCurrentRetailAveragePrice        0.916431
+MMRAcquisitionAuctionCleanPrice    MMRAcquisitonRetailCleanPrice       0.916334
+MMRAcquisitonRetailCleanPrice      MMRCurrentRetailAveragePrice        0.914320
+MMRAcquisitionRetailAveragePrice   MMRCurrentRetailCleanPrice          0.913377
+MMRCurrentAuctionAveragePrice      MMRCurrentRetailCleanPrice          0.911383
+MMRAcquisitionAuctionAveragePrice  MMRAcquisitonRetailCleanPrice       0.907634
+                                   MMRAcquisitionRetailAveragePrice    0.907254
+MMRAcquisitionAuctionCleanPrice    MMRAcquisitionRetailAveragePrice    0.900391
+MMRAcquisitionAuctionAveragePrice  MMRCurrentRetailAveragePrice        0.880135
+MMRAcquisitionAuctionCleanPrice    MMRCurrentRetailCleanPrice          0.879615
+MMRAcquisitionAuctionAveragePrice  MMRCurrentRetailCleanPrice          0.876841
+MMRAcquisitionAuctionCleanPrice    MMRCurrentRetailAveragePrice        0.871455
+MMRAcquisitionRetailAveragePrice   MMRCurrentAuctionAveragePrice       0.859098
+MMRAcquisitonRetailCleanPrice      MMRCurrentAuctionAveragePrice       0.855346
+MMRAcquisitionAuctionAveragePrice  VehBCost                            0.801167
+MMRAcquisitionAuctionCleanPrice    VehBCost                            0.793630
+MMRCurrentAuctionAveragePrice      VehBCost                            0.788331
+MMRCurrentRetailCleanPrice         VehBCost                            0.767583
+MMRCurrentRetailAveragePrice       VehBCost                            0.766656
+MMRAcquisitionRetailAveragePrice   VehBCost                            0.758840
+MMRAcquisitonRetailCleanPrice      VehBCost                            0.756377
+dtype: float64
+            mo_hinh          MSE      RMSE       MAE  R2_test  R2_CV_tb  R2_CV_std  thoi_gian_s
+0  LinearRegression  151722.9192  389.5163  242.7237   0.5959    0.6236     0.0098       0.0087
+1       Ridge a=0.1  151390.5939  389.0894  242.5694   0.5968    0.6237     0.0097       0.0141
+2         Ridge a=1  150197.3992  387.5531  241.7804   0.5999    0.6239     0.0090       0.0075
+3        Ridge a=10  150237.8528  387.6053  240.3824   0.5998    0.6211     0.0076       0.0187
+4       Ridge a=100  163005.6065  403.7395  246.7502   0.5658    0.5769     0.0150       0.0060
+5      Lasso a=0.01  151645.3017  389.4166  242.6990   0.5961    0.6236     0.0098       0.1455
+6       Lasso a=0.1  151060.0433  388.6644  242.5107   0.5976    0.6237     0.0093       0.0383
+7         Lasso a=1  151801.9135  389.6177  242.7922   0.5957    0.6217     0.0087       0.0132
+8        Lasso a=10  166662.1988  408.2428  260.3751   0.5561    0.5698     0.0131       0.0081
+Ti le lop nhan:
+ nhan
+0    0.878
+1    0.122
+Name: proportion, dtype: float64
+LogisticRegression 
+ [[358 169]
+ [ 27  46]] 
+               precision    recall  f1-score   support
+
+           0       0.93      0.68      0.79       527
+           1       0.21      0.63      0.32        73
+
+    accuracy                           0.67       600
+   macro avg       0.57      0.65      0.55       600
+weighted avg       0.84      0.67      0.73       600
+
+RandomForest 
+ [[515  12]
+ [ 67   6]] 
+               precision    recall  f1-score   support
+
+           0       0.88      0.98      0.93       527
+           1       0.33      0.08      0.13        73
+
+    accuracy                           0.87       600
+   macro avg       0.61      0.53      0.53       600
+weighted avg       0.82      0.87      0.83       600
+
+              mo_hinh  F1macro_CV_tb  F1macro_CV_std  AUC_CV_tb  AUC_CV_std  F1macro_test  thoi_gian_s
+0  LogisticRegression         0.5223          0.0165     0.6747      0.0355        0.5523       0.0147
+1        RandomForest         0.4942          0.0283     0.6401      0.0208        0.5303       0.1416
+   depth   train      cv
+0      1  0.5406  0.5257
+1      2  0.5541  0.5301
+2      3  0.5808  0.5446
+3      5  0.6772  0.5500
+4      8  0.8919  0.5411
+5     12  0.9934  0.4819
+6     16  0.9995  0.4670
+              mo_hinh  do_do_chinh_tb  do_lech_chuan_CV  thoi_gian_s          do_do
+0    LinearRegression          0.6236            0.0098       0.0087        R2 (CV)
+1         Ridge a=0.1          0.6237            0.0097       0.0141        R2 (CV)
+2           Ridge a=1          0.6239            0.0090       0.0075        R2 (CV)
+3          Ridge a=10          0.6211            0.0076       0.0187        R2 (CV)
+4         Ridge a=100          0.5769            0.0150       0.0060        R2 (CV)
+5        Lasso a=0.01          0.6236            0.0098       0.1455        R2 (CV)
+6         Lasso a=0.1          0.6237            0.0093       0.0383        R2 (CV)
+7           Lasso a=1          0.6217            0.0087       0.0132        R2 (CV)
+8          Lasso a=10          0.5698            0.0131       0.0081        R2 (CV)
+0  LogisticRegression          0.5223            0.0165       0.0147  F1 macro (CV)
+1        RandomForest          0.4942            0.0283       0.1416  F1 macro (CV)

@@ -1,0 +1,17 @@
+cot,ngoai_lai_IQR,ngoai_lai_z>3,so_sanh
+PurchDate,0,0,cung ket luan
+VehYear,0,0,cung ket luan
+WheelTypeID,0,0,cung ket luan
+VehOdo,10,4,cung ket luan
+MMRAcquisitionAuctionAveragePrice,20,17,cung ket luan
+MMRAcquisitionAuctionCleanPrice,28,17,cung ket luan
+MMRAcquisitionRetailAveragePrice,11,8,cung ket luan
+MMRAcquisitonRetailCleanPrice,48,6,cung ket luan
+MMRCurrentAuctionAveragePrice,21,16,cung ket luan
+MMRCurrentAuctionCleanPrice,73,22,cung ket luan
+MMRCurrentRetailAveragePrice,8,5,cung ket luan
+MMRCurrentRetailCleanPrice,34,28,cung ket luan
+BYRNO,925,0,khac ket luan
+VNZIP1,0,0,cung ket luan
+VehBCost,7,3,cung ket luan
+WarrantyCost,41,29,cung ket luan
