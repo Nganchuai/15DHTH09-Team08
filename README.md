@@ -1,4 +1,3 @@
-# 15DHTH09-Team08
 # 15DHTH09 – Nhóm 08 – Học máy
 
 Bài tập và đồ án môn **Học máy**, Trường Đại học Công Thương TP. HCM, Khoa Khoa học Ứng dụng.
