@@ -18,9 +18,15 @@ Bài tập và đồ án môn **Học máy**, Trường Đại học Công Thư�
 | [`Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung`](Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung) | Đồ án giữa kỳ: phân biệt chữ số chẵn/lẻ khi không biết đặc trưng là gì (đề N16) |
 | [`Nhom8_BC_GD1_HR17`](Nhom8_BC_GD1_HR17) | Báo cáo giai đoạn 1: kiểm chứng công trình robot hình người H2O (đề HR-17) |
 | [`Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay`](Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay) | Đồ án cuối kỳ: nhận diện chữ số viết tay bằng SVD cắt cụt (đề DA-10) |
-| [`BTCN_2001240290_LuuTrongNgan`](BTCN_2001240290_LuuTrongNgan) | Bài tập cá nhân của Lưu Trọng Ngân (bộ D31, robot bám tường) |
-| [`BTCN_2045230119_LEDOYENVY`](BTCN_2045230119_LEDOYENVY) | Bài tập cá nhân của Lê Đỗ Yến Vy (bộ D67, kick) |
-| [`HocMay_BTCN_2001240508`](HocMay_BTCN_2001240508) | Bài tập cá nhân của Trương Quốc Toản (bộ D59, ilpd) |
+| [`Bài Tập Cá Nhân`](B%C3%A0i%20T%E1%BA%ADp%20C%C3%A1%20Nh%C3%A2n) | Bài tập cá nhân của 3 thành viên (xem bảng dưới) |
+
+**Bài Tập Cá Nhân**
+
+| Thư mục | Sinh viên | Bộ dữ liệu |
+|---|---|---|
+| [`BTCN_2001240290_LuuTrongNgan`](B%C3%A0i%20T%E1%BA%ADp%20C%C3%A1%20Nh%C3%A2n/BTCN_2001240290_LuuTrongNgan) | Lưu Trọng Ngân | D31, robot bám tường |
+| [`BTCN_2045230119_LEDOYENVY`](B%C3%A0i%20T%E1%BA%ADp%20C%C3%A1%20Nh%C3%A2n/BTCN_2045230119_LEDOYENVY) | Lê Đỗ Yến Vy | D67, kick |
+| [`HocMay_BTCN_2001240508`](B%C3%A0i%20T%E1%BA%ADp%20C%C3%A1%20Nh%C3%A2n/HocMay_BTCN_2001240508) | Trương Quốc Toản | D59, ilpd |
 
 ---
 
