@@ -15,9 +15,9 @@ Bài tập và đồ án môn **Học máy**, Trường Đại học Công Thư�
 
 | Thư mục | Nội dung |
 |---|---|
-| [`Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung`](Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung) | Đồ án giữa kỳ: phân biệt chữ số chẵn/lẻ khi không biết đặc trưng là gì (đề N16) |
-| [`Nhom8_BC_GD1_HR17`](Nhom8_BC_GD1_HR17) | Báo cáo giai đoạn 1: kiểm chứng công trình robot hình người H2O (đề HR-17) |
-| [`Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay`](Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay) | Đồ án cuối kỳ: nhận diện chữ số viết tay bằng SVD cắt cụt (đề DA-10) |
+| [`GK_Phan_Biet_Chan_Le_Khong_Biet_Dac_Trung`](GK_Phan_Biet_Chan_Le_Khong_Biet_Dac_Trung) | Đồ án giữa kỳ: phân biệt chữ số chẵn/lẻ khi không biết đặc trưng là gì (đề N16) |
+| [`GD1_HR17_H2O_Robot_Hinh_Nguoi`](GD1_HR17_H2O_Robot_Hinh_Nguoi) | Báo cáo giai đoạn 1: kiểm chứng công trình robot hình người H2O (đề HR-17) |
+| [`CK_Nhan_Dien_Chu_So_Viet_Tay`](CK_Nhan_Dien_Chu_So_Viet_Tay) | Đồ án cuối kỳ: nhận diện chữ số viết tay bằng SVD cắt cụt (đề DA-10) |
 | [`Bài Tập Cá Nhân`](B%C3%A0i%20T%E1%BA%ADp%20C%C3%A1%20Nh%C3%A2n) | Bài tập cá nhân của 3 thành viên (xem bảng dưới) |
 
 **Bài Tập Cá Nhân**
@@ -94,6 +94,6 @@ Nghiên cứu và kiểm chứng công trình *Learning Human-to-Humanoid Real-T
 - Môi trường: Ubuntu 20.04 (WSL2), Isaac Gym Preview 4, Python 3.8, PyTorch 2.4.1 + CUDA 12.1, GPU RTX 3050 Laptop 6GB.
 - Đã làm: chia tập Train/Validation/Test, huấn luyện PPO 1.000 vòng, đánh giá MPJPE, quét tham số vật lý (ma sát, khối lượng, độ trễ, hệ số PD) và thử dữ liệu ngoài phân phối (OOD).
 
-Chi tiết tiến độ và kết quả nằm trong [`HR17_TIEN_DO_VA_KET_QUA.md`](Nhom8_BC_GD1_HR17/2_Ma_nguon/HR17_TIEN_DO_VA_KET_QUA.md).
+Chi tiết tiến độ và kết quả nằm trong [`HR17_TIEN_DO_VA_KET_QUA.md`](GD1_HR17_H2O_Robot_Hinh_Nguoi/2_Ma_nguon/HR17_TIEN_DO_VA_KET_QUA.md).
 
-**Video báo cáo HR17** được chia thành 2 phần zip (mỗi phần dưới 100MB) trong `Nhom8_BC_GD1_HR17/4_Video/`. Tải cả `Video_bao_cao_GD1_HR17.zip` và `Video_bao_cao_GD1_HR17.z01` vào cùng một thư mục, rồi mở file `.zip` bằng 7-Zip hoặc WinRAR để giải nén ra `Video_bao_cao_GD1_HR17.mp4`.
+**Video báo cáo HR17** được chia thành 2 phần zip (mỗi phần dưới 100MB) trong `GD1_HR17_H2O_Robot_Hinh_Nguoi/4_Video/`. Tải cả `Video_bao_cao_GD1_HR17.zip` và `Video_bao_cao_GD1_HR17.z01` vào cùng một thư mục, rồi mở file `.zip` bằng 7-Zip hoặc WinRAR để giải nén ra `Video_bao_cao_GD1_HR17.mp4`.
