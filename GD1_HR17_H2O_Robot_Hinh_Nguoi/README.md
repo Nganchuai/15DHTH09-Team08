@@ -11,7 +11,7 @@ Báo cáo giai đoạn 1, học phần Học máy, lớp 15DHTH09, Nhóm 8.
 
 | Thư mục | Nội dung |
 |---|---|
-| [1_Bao_cao](1_Bao_cao) | Báo cáo Word và PDF |
+| [1_Bao_cao](1_Bao_cao) | Báo cáo PDF |
 | [2_Ma_nguon](2_Ma_nguon) | Mã nguồn, dữ liệu, checkpoint, log và kết quả |
 | [3_PPT](3_PPT) | Slide thuyết trình |
 | [4_Video](4_Video) | Video báo cáo (17 phút), zip chia 2 phần để mỗi file dưới 100 MB |

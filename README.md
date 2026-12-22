@@ -63,7 +63,7 @@ Bài tập và đồ án môn **Học máy**, Trường Đại học Công Thư�
 
 ```
 1_MaNguon/        EDA_main.py, 9 biểu đồ và các bảng kết quả (.csv)
-2_Bao_cao/        Báo cáo Word
+2_Bao_cao/        Báo cáo (PDF)
 3_PPTX/           Slide thuyết trình
 4_Video_BaoCao/   Video báo cáo
 ```

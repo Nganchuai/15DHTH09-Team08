@@ -18,7 +18,7 @@ Mỗi chữ số có một không gian con riêng, dựng bằng SVD cắt cụt
 
 | Thư mục | Bên trong |
 |---|---|
-| [Word](Word/) | Báo cáo cuối kì |
+| [Word](Word/) | Báo cáo cuối kì (PDF) |
 | [PPT](PPT/) | Slide thuyết trình, 20 slide |
 | [Ma_nguon](Ma_nguon/) | Mã nguồn, kết quả thí nghiệm, ứng dụng web |
 | [Video](Video/) | Video thuyết trình |
