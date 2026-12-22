@@ -17,7 +17,7 @@ Bài tập và đồ án môn **Học máy**, Trường Đại học Công Thư�
 |---|---|
 | [`Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung`](Nhom8_DAGK_Phan_Biet_chang_Le_ko_biet_dac_trung) | Đồ án giữa kỳ: phân biệt chữ số chẵn/lẻ khi không biết đặc trưng là gì (đề N16) |
 | [`Nhom8_BC_GD1_HR17`](Nhom8_BC_GD1_HR17) | Báo cáo giai đoạn 1: kiểm chứng công trình robot hình người H2O (đề HR-17) |
-| `Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay` | Đồ án cuối kỳ: nhận diện chữ số viết tay bằng SVD cắt cụt (đề DA-10), sắp cập nhật |
+| [`Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay`](Nhom8_DACK_Nhan_Dien_Chu_So_Viet_Tay) | Đồ án cuối kỳ: nhận diện chữ số viết tay bằng SVD cắt cụt (đề DA-10) |
 | [`BTCN_2001240290_LuuTrongNgan`](BTCN_2001240290_LuuTrongNgan) | Bài tập cá nhân của Lưu Trọng Ngân (bộ D31, robot bám tường) |
 | [`BTCN_2045230119_LEDOYENVY`](BTCN_2045230119_LEDOYENVY) | Bài tập cá nhân của Lê Đỗ Yến Vy (bộ D67, kick) |
 | [`HocMay_BTCN_2001240508`](HocMay_BTCN_2001240508) | Bài tập cá nhân của Trương Quốc Toản (bộ D59, ilpd) |
@@ -89,3 +89,5 @@ Nghiên cứu và kiểm chứng công trình *Learning Human-to-Humanoid Real-T
 - Đã làm: chia tập Train/Validation/Test, huấn luyện PPO 1.000 vòng, đánh giá MPJPE, quét tham số vật lý (ma sát, khối lượng, độ trễ, hệ số PD) và thử dữ liệu ngoài phân phối (OOD).
 
 Chi tiết tiến độ và kết quả nằm trong [`HR17_TIEN_DO_VA_KET_QUA.md`](Nhom8_BC_GD1_HR17/2_Ma_nguon/HR17_TIEN_DO_VA_KET_QUA.md).
+
+**Video báo cáo HR17** được chia thành 2 phần zip (mỗi phần dưới 100MB) trong `Nhom8_BC_GD1_HR17/4_Video/`. Tải cả `Video_bao_cao_GD1_HR17.zip` và `Video_bao_cao_GD1_HR17.z01` vào cùng một thư mục, rồi mở file `.zip` bằng 7-Zip hoặc WinRAR để giải nén ra `Video_bao_cao_GD1_HR17.mp4`.
