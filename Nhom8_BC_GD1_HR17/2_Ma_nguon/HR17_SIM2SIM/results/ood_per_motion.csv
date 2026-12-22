@@ -1,0 +1,10 @@
+tag,checkpoint,motion_file,friction,mass_scale,pd_scale,delay,keep_rfi,motion_idx,motion_name,motion_len_s,n_samples,survived_s,survival_ratio,completed,cause,gx,gy,mpjpe_mean,mpjpe_first46,mpjpe_final,group
+ood_ck200,200,ood.pkl,,,,,False,0,OOD_stand_still,3.967,52,1.04,0.2622,False,gravity,-0.7259,-0.0858,0.17581,0.16372,0.29141,stand_still
+ood_ck200,200,ood.pkl,,,,,False,1,OOD_arms_up,4.967,81,1.62,0.3262,False,gravity,-0.2473,0.7277,0.30592,0.16235,0.94972,arms_up
+ood_ck200,200,ood.pkl,,,,,False,2,OOD_arms_side,4.967,74,1.48,0.298,False,gravity,0.1393,0.731,0.30165,0.17437,0.88295,arms_side
+ood_ck200,200,ood.pkl,,,,,False,3,OOD_torso_twist,4.967,61,1.22,0.2456,False,gravity,-0.7075,-0.0035,0.20542,0.15384,0.49847,torso_twist
+ood_ck200,200,ood.pkl,,,,,False,4,OOD_wave_right,4.967,73,1.46,0.294,False,gravity,0.1214,0.7086,0.30468,0.17464,0.81614,wave_right
+ood_ck200,200,ood.pkl,,,,,False,5,OOD_speed2x_0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,1.4,71,1.42,1.0,True,completed,-0.164,0.2834,0.21575,0.16127,0.44583,speed2x
+ood_ck200,200,ood.pkl,,,,,False,6,OOD_speed2x_0-KIT_572_punch_left01_poses,3.45,58,1.16,0.3362,False,gravity,-0.7117,-0.0808,0.24814,0.18972,0.60793,speed2x
+ood_ck200,200,ood.pkl,,,,,False,7,OOD_speed2x_0-KIT_572_punch_left04_poses,3.65,74,1.48,0.4055,False,gravity,0.7262,0.0366,0.27917,0.17105,0.75281,speed2x
+ood_ck200,200,ood.pkl,,,,,False,8,OOD_speed2x_0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,1.167,49,0.98,0.84,False,gravity,-0.7429,0.1753,0.19735,0.1803,0.48531,speed2x

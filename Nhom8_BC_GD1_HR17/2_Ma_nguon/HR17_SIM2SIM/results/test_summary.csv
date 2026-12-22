@@ -1,0 +1,2 @@
+tag,n_motion,completed,completion_rate,survived_s,survival_ratio,mpjpe_mean,mpjpe_first20,causes
+test_ck200,5,0,0.0,1.4120000000000001,0.41834000000000005,0.297396,0.1428154774010181,gravity:5

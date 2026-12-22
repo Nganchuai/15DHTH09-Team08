@@ -1,0 +1,2 @@
+# Script chay trong Linux/WSL phai giu xuong dong LF, ke ca khi clone tren Windows
+*.sh text eol=lf

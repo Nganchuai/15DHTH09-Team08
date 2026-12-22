@@ -1,0 +1,217 @@
+tag,checkpoint,motion_file,friction,mass_scale,pd_scale,delay,keep_rfi,motion_idx,motion_name,motion_len_s,n_samples,survived_s,survival_ratio,completed,cause,gx,gy,mpjpe_mean,mpjpe_first46,mpjpe_final
+val_ck100,100,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,44,0.88,0.3143,False,gravity,-0.7203,-0.3231,0.21202,,0.56196
+val_ck100,100,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,49,0.98,0.142,False,gravity,-0.7182,-0.2108,0.22326,0.20342,0.55917
+val_ck100,100,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,52,1.04,0.1425,False,gravity,-0.7056,-0.1476,0.22038,0.18726,0.54913
+val_ck100,100,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,49,0.98,0.42,False,gravity,-0.7113,0.4382,0.22369,0.20191,0.58934
+val_ck200,200,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,63,1.26,0.45,False,gravity,-0.7268,0.1668,0.21057,0.15864,0.47358
+val_ck200,200,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,78,1.56,0.2261,False,gravity,-0.5033,-0.7664,0.35652,0.17939,1.16629
+val_ck200,200,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,63,1.26,0.1726,False,gravity,0.7073,0.1989,0.27274,0.19973,0.64478
+val_ck200,200,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,50,1.0,0.4286,False,gravity,-0.7331,0.1534,0.19089,0.16824,0.49279
+val_ck300,300,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,43,0.86,0.3071,False,gravity,-0.7009,-0.3501,0.23903,,0.49956
+val_ck300,300,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,53,1.06,0.1536,False,gravity,0.4414,0.7046,0.3203,0.25728,0.83955
+val_ck300,300,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,61,1.22,0.1671,False,gravity,0.7243,-0.2364,0.31198,0.21771,0.77555
+val_ck300,300,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,48,0.96,0.4114,False,gravity,-0.7519,-0.2115,0.22773,0.21738,0.48013
+val_ck400,400,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,54,1.08,0.3857,False,gravity,-0.7225,-0.4604,0.26929,0.22789,0.62193
+val_ck400,400,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,61,1.22,0.1768,False,gravity,0.7333,0.2998,0.18872,0.13935,0.51291
+val_ck400,400,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,47,0.94,0.1288,False,gravity,-0.2672,-0.7576,0.2018,0.19389,0.56548
+val_ck400,400,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,39,0.78,0.3343,False,gravity,-0.4578,-0.7189,0.25323,,0.56857
+val_ck500,500,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,19,0.38,0.1357,False,gravity,-0.712,-0.0576,0.20908,,0.4182
+val_ck500,500,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,47,0.94,0.1362,False,gravity,0.7215,0.5359,0.2942,0.28705,0.62324
+val_ck500,500,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,50,1.0,0.137,False,gravity,0.734,-0.388,0.25705,0.22742,0.64618
+val_ck500,500,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,38,0.76,0.3257,False,gravity,0.7277,0.1655,0.30243,,0.53254
+val_ck600,600,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,28,0.56,0.2,False,gravity,-0.7671,-0.0225,0.19255,,0.42553
+val_ck600,600,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,22,0.44,0.0638,False,gravity,-0.7044,0.2781,0.12424,,0.39929
+val_ck600,600,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,61,1.22,0.1671,False,gravity,-0.7123,-0.2305,0.34266,0.31925,0.57375
+val_ck600,600,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,65,1.3,0.5571,False,gravity,-0.3141,0.765,0.28838,0.27481,0.62442
+val_ck700,700,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,44,0.88,0.3143,False,gravity,-0.5282,-0.7378,0.34491,,0.69796
+val_ck700,700,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,27,0.54,0.0783,False,gravity,-0.7233,0.4628,0.30577,,0.43746
+val_ck700,700,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,18,0.36,0.0493,False,gravity,-0.002,-0.7703,0.29011,,0.67037
+val_ck700,700,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,31,0.62,0.2657,False,gravity,0.7722,0.4292,0.3759,,0.66067
+val_ck800,800,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,48,0.96,0.3429,False,gravity,-0.7828,-0.5653,0.39397,0.36855,1.01053
+val_ck800,800,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,69,1.38,0.2,False,gravity,-0.6069,0.7294,0.37647,0.30391,0.75538
+val_ck800,800,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,35,0.7,0.0959,False,gravity,-0.4061,-0.7675,0.25299,,0.60676
+val_ck800,800,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,24,0.48,0.2057,False,gravity,-0.7378,-0.651,0.24442,,0.64816
+val_ck900,900,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,30,0.6,0.2143,False,gravity,-0.7174,-0.3776,0.28422,,0.60656
+val_ck900,900,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,23,0.46,0.0667,False,gravity,-0.758,0.1998,0.16375,,0.37511
+val_ck900,900,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,52,1.04,0.1425,False,gravity,-0.7348,0.2056,0.28002,0.24609,0.61572
+val_ck900,900,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,29,0.58,0.2486,False,gravity,-0.0372,-0.7855,0.25678,,0.58273
+val_ck1000,1000,validation.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,32,0.64,0.2286,False,gravity,0.7211,-0.4647,0.33434,,0.79251
+val_ck1000,1000,validation.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,49,0.98,0.142,False,gravity,-0.2697,-0.7108,0.33311,0.31593,0.62384
+val_ck1000,1000,validation.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,50,1.0,0.137,False,gravity,-0.2133,-0.7467,0.39892,0.37626,0.71207
+val_ck1000,1000,validation.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,41,0.82,0.3514,False,gravity,-0.2227,-0.7621,0.28955,,0.62017
+test_ck200,200,test.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,77,1.54,0.5634,False,gravity,0.7084,0.3805,0.28439,0.15771,0.83841
+test_ck200,200,test.pkl,,,,,False,1,0-KIT_442_Punch01_poses,6.4,69,1.38,0.2156,False,gravity,-0.7272,-0.0559,0.2392,0.17258,0.59358
+test_ck200,200,test.pkl,,,,,False,2,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,73,1.46,0.5763,False,gravity,-0.3416,0.7061,0.31887,0.17542,0.90905
+test_ck200,200,test.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,51,1.02,0.4192,False,gravity,-0.4915,0.7277,0.31847,0.26441,0.91588
+test_ck200,200,test.pkl,,,,,False,4,0-KIT_572_punch_right01_poses,5.233,83,1.66,0.3172,False,gravity,0.7031,-0.2061,0.32605,0.18651,0.83067
+sweep_baseline,200,heldout.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,63,1.26,0.45,False,gravity,-0.7268,0.1668,0.21057,0.15864,0.47358
+sweep_baseline,200,heldout.pkl,,,,,False,1,0-KIT_572_punch_left01_poses,6.9,76,1.52,0.2203,False,gravity,-0.4734,-0.7389,0.33303,0.17801,1.04251
+sweep_baseline,200,heldout.pkl,,,,,False,2,0-KIT_572_punch_left04_poses,7.3,69,1.38,0.189,False,gravity,0.7176,0.1712,0.29551,0.19826,0.74297
+sweep_baseline,200,heldout.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,49,0.98,0.42,False,gravity,-0.7316,0.0908,0.18666,0.17018,0.46369
+sweep_baseline,200,heldout.pkl,,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,59,1.18,0.4317,False,gravity,-0.7137,-0.2115,0.16596,0.14203,0.33287
+sweep_baseline,200,heldout.pkl,,,,,False,5,0-KIT_442_Punch01_poses,6.4,92,1.84,0.2875,False,gravity,0.7557,-0.4637,0.34214,0.16657,1.04371
+sweep_baseline,200,heldout.pkl,,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,91,1.82,0.7184,False,gravity,0.1957,0.7345,0.30499,0.1597,0.9046
+sweep_baseline,200,heldout.pkl,,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,42,0.84,0.3452,False,gravity,-0.7087,0.2591,0.21537,,0.45635
+sweep_baseline,200,heldout.pkl,,,,,False,8,0-KIT_572_punch_right01_poses,5.233,57,1.14,0.2178,False,gravity,0.7153,0.1383,0.29184,0.22336,0.69708
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,48,0.96,0.3429,False,gravity,-0.7213,-0.1226,0.19962,0.19054,0.41822
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,1,0-KIT_572_punch_left01_poses,6.9,59,1.18,0.171,False,gravity,-0.5122,-0.7103,0.26577,0.18747,0.75006
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,2,0-KIT_572_punch_left04_poses,7.3,58,1.16,0.1589,False,gravity,-0.7332,-0.3854,0.25703,0.20697,0.55687
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,46,0.92,0.3943,False,gravity,-0.7301,-0.3575,0.1928,0.1928,0.41966
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,49,0.98,0.3585,False,gravity,-0.775,-0.1622,0.17623,0.16698,0.32707
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,5,0-KIT_442_Punch01_poses,6.4,73,1.46,0.2281,False,gravity,0.7074,-0.0169,0.3167,0.19508,0.76677
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,51,1.02,0.4026,False,gravity,-0.7523,0.0632,0.18555,0.16734,0.37313
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,39,0.78,0.3205,False,gravity,-0.7226,-0.3506,0.23836,,0.53524
+sweep_friction_0.25,200,heldout.pkl,0.25,,,,False,8,0-KIT_572_punch_right01_poses,5.233,85,1.7,0.3248,False,gravity,0.7014,-0.5708,0.40372,0.19019,1.11128
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,43,0.86,0.3071,False,gravity,-0.7042,-0.002,0.17179,,0.28326
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,1,0-KIT_572_punch_left01_poses,6.9,79,1.58,0.229,False,gravity,-0.7475,-0.1595,0.28423,0.18183,0.73662
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,2,0-KIT_572_punch_left04_poses,7.3,76,1.52,0.2082,False,gravity,0.7329,0.1227,0.26364,0.17078,0.69628
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,60,1.2,0.5143,False,gravity,-0.7425,-0.3118,0.23122,0.1616,0.6355
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,53,1.06,0.3878,False,gravity,-0.7012,0.1558,0.2148,0.18656,0.42981
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,5,0-KIT_442_Punch01_poses,6.4,87,1.74,0.2719,False,gravity,0.3975,0.7371,0.30576,0.1706,0.89813
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,56,1.12,0.4421,False,gravity,-0.7038,0.0718,0.19288,0.16041,0.36901
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,40,0.8,0.3288,False,gravity,-0.7034,0.1538,0.20116,,0.40846
+sweep_friction_0.5,200,heldout.pkl,0.5,,,,False,8,0-KIT_572_punch_right01_poses,5.233,94,1.88,0.3592,False,gravity,-0.566,-0.7376,0.36157,0.18978,1.07019
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,50,1.0,0.3571,False,gravity,-0.7404,-0.1091,0.18694,0.17086,0.39598
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,1,0-KIT_572_punch_left01_poses,6.9,73,1.46,0.2116,False,gravity,-0.7024,-0.0719,0.24379,0.166,0.62151
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,2,0-KIT_572_punch_left04_poses,7.3,82,1.64,0.2247,False,gravity,0.7007,0.207,0.30909,0.18707,0.76074
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,49,0.98,0.42,False,gravity,-0.7032,0.1971,0.1889,0.17238,0.46715
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,51,1.02,0.3732,False,gravity,-0.7793,-0.0066,0.16735,0.15435,0.29859
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,5,0-KIT_442_Punch01_poses,6.4,68,1.36,0.2125,False,gravity,-0.1813,-0.7195,0.29347,0.18608,0.76588
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,54,1.08,0.4263,False,gravity,-0.7179,-0.241,0.17337,0.1489,0.36068
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,52,1.04,0.4274,False,gravity,-0.5368,0.718,0.32226,0.25914,0.93101
+sweep_friction_0.75,200,heldout.pkl,0.75,,,,False,8,0-KIT_572_punch_right01_poses,5.233,92,1.84,0.3516,False,gravity,0.7089,-0.3476,0.34743,0.17117,1.01632
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,73,1.46,0.5214,False,gravity,-0.7106,0.3143,0.24609,0.16131,0.6599
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,1,0-KIT_572_punch_left01_poses,6.9,66,1.32,0.1913,False,gravity,-0.7074,-0.3666,0.25745,0.17031,0.70906
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,2,0-KIT_572_punch_left04_poses,7.3,75,1.5,0.2055,False,gravity,-0.3393,-0.7065,0.34439,0.18765,0.95565
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,49,0.98,0.42,False,gravity,-0.7244,-0.083,0.18372,0.16879,0.43771
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,69,1.38,0.5049,False,gravity,-0.2752,0.7197,0.30569,0.18942,0.83106
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,5,0-KIT_442_Punch01_poses,6.4,96,1.92,0.3,False,gravity,0.7296,-0.4861,0.34213,0.15434,1.0914
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,50,1.0,0.3947,False,gravity,-0.7178,0.0708,0.18726,0.16674,0.45034
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,48,0.96,0.3945,False,gravity,-0.7204,0.2974,0.22486,0.21239,0.52956
+sweep_friction_1.5,200,heldout.pkl,1.5,,,,False,8,0-KIT_572_punch_right01_poses,5.233,88,1.76,0.3363,False,gravity,0.5584,-0.7156,0.39046,0.18576,1.15285
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,64,1.28,0.4571,False,gravity,-0.7317,0.0606,0.19524,0.15826,0.39579
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,1,0-KIT_572_punch_left01_poses,6.9,73,1.46,0.2116,False,gravity,-0.6244,-0.7103,0.32709,0.17363,1.07714
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,2,0-KIT_572_punch_left04_poses,7.3,73,1.46,0.2,False,gravity,0.1099,-0.712,0.35218,0.21848,0.89447
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,52,1.04,0.4457,False,gravity,-0.713,0.2985,0.21442,0.17863,0.55897
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,74,1.48,0.5415,False,gravity,-0.323,0.7552,0.26596,0.14901,0.84655
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,5,0-KIT_442_Punch01_poses,6.4,83,1.66,0.2594,False,gravity,0.706,-0.4444,0.33242,0.17332,1.00736
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,46,0.92,0.3632,False,gravity,-0.7219,0.0753,0.20945,0.20945,0.50706
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,45,0.9,0.3699,False,gravity,-0.7045,0.0335,0.18726,,0.37412
+sweep_friction_2.0,200,heldout.pkl,2.0,,,,False,8,0-KIT_572_punch_right01_poses,5.233,69,1.38,0.2637,False,gravity,0.7093,0.1126,0.24589,0.16003,0.66011
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,119,2.38,0.85,False,gravity,-0.5748,0.7292,0.29327,0.15024,1.00032
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,1,0-KIT_572_punch_left01_poses,6.9,13,0.26,0.0377,False,gravity,-0.2646,-0.7493,0.21927,,0.44857
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,2,0-KIT_572_punch_left04_poses,7.3,73,1.46,0.2,False,gravity,-0.7078,-0.4715,0.23202,0.15603,0.65005
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,54,1.08,0.4629,False,gravity,-0.7156,0.1288,0.18853,0.16295,0.38114
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,45,0.9,0.3293,False,gravity,-0.7299,-0.0068,0.17226,,0.32924
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,5,0-KIT_442_Punch01_poses,6.4,72,1.44,0.225,False,gravity,-0.7024,-0.1884,0.26475,0.16813,0.70679
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,62,1.24,0.4895,False,gravity,-0.7146,-0.0344,0.18616,0.14564,0.40433
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,48,0.96,0.3945,False,gravity,-0.528,-0.7266,0.23875,0.22028,0.68999
+sweep_mass_0.8,200,heldout.pkl,,0.8,,,False,8,0-KIT_572_punch_right01_poses,5.233,94,1.88,0.3592,False,gravity,-0.4232,-0.7112,0.37887,0.19497,1.0421
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,74,1.48,0.5286,False,gravity,-0.7249,0.1587,0.19467,0.15788,0.38032
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,1,0-KIT_572_punch_left01_poses,6.9,59,1.18,0.171,False,gravity,-0.7428,-0.0962,0.1957,0.15159,0.47578
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,2,0-KIT_572_punch_left04_poses,7.3,70,1.4,0.1918,False,gravity,0.0365,-0.7058,0.3718,0.21754,0.94446
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,47,0.94,0.4029,False,gravity,-0.7135,-0.0579,0.19016,0.18516,0.42009
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,45,0.9,0.3293,False,gravity,-0.7047,0.0863,0.17216,,0.33896
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,5,0-KIT_442_Punch01_poses,6.4,90,1.8,0.2812,False,gravity,0.7174,0.2467,0.30026,0.17526,0.76103
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,63,1.26,0.4974,False,gravity,-0.721,-0.3906,0.21735,0.14931,0.6018
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,41,0.82,0.337,False,gravity,-0.727,0.1995,0.20692,,0.44546
+sweep_mass_0.9,200,heldout.pkl,,0.9,,,False,8,0-KIT_572_punch_right01_poses,5.233,84,1.68,0.321,False,gravity,-0.2055,-0.7029,0.31829,0.17735,0.84089
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,49,0.98,0.35,False,gravity,-0.7627,0.0722,0.18568,0.17678,0.33371
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,1,0-KIT_572_punch_left01_poses,6.9,57,1.14,0.1652,False,gravity,-0.7224,-0.0982,0.24263,0.19001,0.59287
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,2,0-KIT_572_punch_left04_poses,7.3,72,1.44,0.1973,False,gravity,0.7065,-0.3468,0.31335,0.18554,0.82946
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,52,1.04,0.4457,False,gravity,-0.705,0.2744,0.22438,0.18695,0.5876
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,79,1.58,0.578,False,gravity,-0.5087,0.715,0.2684,0.15035,0.83028
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,5,0-KIT_442_Punch01_poses,6.4,71,1.42,0.2219,False,gravity,0.7245,-0.0242,0.26149,0.16398,0.6945
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,81,1.62,0.6395,False,gravity,-0.3006,0.7022,0.275,0.15415,0.84028
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,45,0.9,0.3699,False,gravity,-0.7481,0.1075,0.19241,,0.40869
+sweep_mass_1.1,200,heldout.pkl,,1.1,,,False,8,0-KIT_572_punch_right01_poses,5.233,84,1.68,0.321,False,gravity,0.5178,-0.7252,0.43231,0.2183,1.18756
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,43,0.86,0.3071,False,gravity,-0.7281,0.0186,0.25117,,0.55528
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,1,0-KIT_572_punch_left01_poses,6.9,94,1.88,0.2725,False,gravity,-0.2446,-0.7103,0.31593,0.16841,0.9608
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,2,0-KIT_572_punch_left04_poses,7.3,87,1.74,0.2384,False,gravity,0.7249,0.1004,0.25484,0.17009,0.7215
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,52,1.04,0.4457,False,gravity,-0.7137,0.1817,0.20713,0.17486,0.52445
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,51,1.02,0.3732,False,gravity,-0.7176,0.0393,0.16628,0.15313,0.30618
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,5,0-KIT_442_Punch01_poses,6.4,78,1.56,0.2437,False,gravity,0.704,-0.0275,0.28575,0.16515,0.7558
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,47,0.94,0.3711,False,gravity,-0.73,-0.0881,0.20224,0.19723,0.43271
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,45,0.9,0.3699,False,gravity,-0.7358,0.1353,0.24478,,0.55948
+sweep_mass_1.2,200,heldout.pkl,,1.2,,,False,8,0-KIT_572_punch_right01_poses,5.233,62,1.24,0.2369,False,gravity,0.7351,0.2094,0.26825,0.18651,0.69051
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,56,1.12,0.4,False,gravity,-0.7352,-0.0408,0.20179,0.17809,0.40602
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,1,0-KIT_572_punch_left01_poses,6.9,100,2.0,0.2899,False,gravity,0.4077,-0.7642,0.35848,0.18139,1.08439
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,2,0-KIT_572_punch_left04_poses,7.3,94,1.88,0.2575,False,gravity,0.1529,-0.712,0.33472,0.18678,0.9151
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,57,1.14,0.4886,False,gravity,-0.5983,0.7334,0.33367,0.23742,0.9721
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,78,1.56,0.5707,False,gravity,-0.5198,0.7026,0.27161,0.1689,0.80897
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,5,0-KIT_442_Punch01_poses,6.4,91,1.82,0.2844,False,gravity,0.0249,-0.7157,0.3101,0.18447,0.82364
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,51,1.02,0.4026,False,gravity,-0.7014,0.1397,0.21049,0.19166,0.43323
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,63,1.26,0.5178,False,gravity,-0.2754,0.7288,0.31465,0.20119,0.88518
+sweep_pd_0.7,200,heldout.pkl,,,0.7,,False,8,0-KIT_572_punch_right01_poses,5.233,56,1.12,0.214,False,gravity,-0.7167,-0.1795,0.25767,0.21119,0.58086
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,71,1.42,0.5071,False,gravity,-0.0118,0.7091,0.3025,0.18287,0.81493
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,1,0-KIT_572_punch_left01_poses,6.9,66,1.32,0.1913,False,gravity,0.7223,0.2972,0.28973,0.20017,0.71323
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,2,0-KIT_572_punch_left04_poses,7.3,59,1.18,0.1616,False,gravity,-0.7032,-0.3195,0.25365,0.20626,0.57393
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,49,0.98,0.42,False,gravity,-0.7485,0.2663,0.25347,0.23184,0.62187
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,52,1.04,0.3805,False,gravity,-0.704,0.2519,0.20936,0.18383,0.45704
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,5,0-KIT_442_Punch01_poses,6.4,87,1.74,0.2719,False,gravity,0.7153,-0.0822,0.32277,0.19733,0.82229
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,47,0.94,0.3711,False,gravity,-0.7136,0.0246,0.19292,0.18843,0.39959
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,56,1.12,0.4603,False,gravity,-0.3962,0.7107,0.304,0.22003,0.85338
+sweep_pd_0.85,200,heldout.pkl,,,0.85,,False,8,0-KIT_572_punch_right01_poses,5.233,68,1.36,0.2599,False,gravity,0.7235,0.1006,0.26229,0.17786,0.66387
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,60,1.2,0.4286,False,gravity,-0.7024,-0.0694,0.19581,0.15574,0.47108
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,1,0-KIT_572_punch_left01_poses,6.9,60,1.2,0.1739,False,gravity,-0.7053,-0.1835,0.24769,0.17506,0.6618
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,2,0-KIT_572_punch_left04_poses,7.3,75,1.5,0.2055,False,gravity,-0.7061,-0.1301,0.2476,0.1705,0.6068
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,46,0.92,0.3943,False,gravity,-0.7073,0.1563,0.17344,0.17344,0.37834
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,47,0.94,0.3439,False,gravity,-0.7124,0.0793,0.18108,0.17738,0.35116
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,5,0-KIT_442_Punch01_poses,6.4,125,2.5,0.3906,False,gravity,-0.7235,-0.3187,0.21742,0.15799,0.53275
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,80,1.6,0.6316,False,gravity,0.2757,0.7039,0.33628,0.1631,1.0581
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,41,0.82,0.337,False,gravity,-0.7244,0.1876,0.21481,,0.48497
+sweep_pd_1.15,200,heldout.pkl,,,1.15,,False,8,0-KIT_572_punch_right01_poses,5.233,69,1.38,0.2637,False,gravity,-0.59,-0.7273,0.3099,0.19448,0.92528
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,42,0.84,0.3,False,gravity,-0.7226,-0.2323,0.19373,,0.38078
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,1,0-KIT_572_punch_left01_poses,6.9,61,1.22,0.1768,False,gravity,-0.721,-0.1426,0.25385,0.18714,0.6397
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,2,0-KIT_572_punch_left04_poses,7.3,75,1.5,0.2055,False,gravity,-0.7321,-0.2104,0.23878,0.15523,0.62703
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,72,1.44,0.6171,False,gravity,-0.2175,0.73,0.28655,0.15698,0.85966
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,50,1.0,0.3659,False,gravity,-0.7266,0.0077,0.18435,0.17334,0.31518
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,5,0-KIT_442_Punch01_poses,6.4,90,1.8,0.2812,False,gravity,0.717,-0.5165,0.36059,0.18305,1.08148
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,47,0.94,0.3711,False,gravity,-0.7755,-0.1628,0.19949,0.19388,0.45761
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,45,0.9,0.3699,False,gravity,-0.7021,0.0048,0.16824,,0.32662
+sweep_pd_1.3,200,heldout.pkl,,,1.3,,False,8,0-KIT_572_punch_right01_poses,5.233,21,0.42,0.0803,False,gravity,-0.7139,0.0125,0.25516,,0.38236
+sweep_delay_1,200,heldout.pkl,,,,1,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,48,0.96,0.3429,False,gravity,-0.736,-0.0259,0.20518,0.19485,0.456
+sweep_delay_1,200,heldout.pkl,,,,1,False,1,0-KIT_572_punch_left01_poses,6.9,71,1.42,0.2058,False,gravity,0.7396,0.1399,0.24349,0.16377,0.66863
+sweep_delay_1,200,heldout.pkl,,,,1,False,2,0-KIT_572_punch_left04_poses,7.3,51,1.02,0.1397,False,gravity,0.7124,0.1948,0.27888,0.24916,0.60856
+sweep_delay_1,200,heldout.pkl,,,,1,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,45,0.9,0.3857,False,gravity,-0.7128,-0.0507,0.17017,,0.32029
+sweep_delay_1,200,heldout.pkl,,,,1,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,78,1.56,0.5707,False,gravity,-0.6366,0.7155,0.36188,0.16041,1.26029
+sweep_delay_1,200,heldout.pkl,,,,1,False,5,0-KIT_442_Punch01_poses,6.4,60,1.2,0.1875,False,gravity,0.7249,0.1107,0.24681,0.18414,0.60322
+sweep_delay_1,200,heldout.pkl,,,,1,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,69,1.38,0.5447,False,contact,0.3576,0.6539,0.24717,0.15025,0.77008
+sweep_delay_1,200,heldout.pkl,,,,1,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,65,1.3,0.5342,False,gravity,-0.7156,-0.2898,0.21917,0.14656,0.56836
+sweep_delay_1,200,heldout.pkl,,,,1,False,8,0-KIT_572_punch_right01_poses,5.233,53,1.06,0.2025,False,gravity,0.7105,0.224,0.25575,0.2176,0.57983
+sweep_delay_2,200,heldout.pkl,,,,2,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,67,1.34,0.4786,False,contact,0.6708,0.6414,0.26991,0.16066,0.83389
+sweep_delay_2,200,heldout.pkl,,,,2,False,1,0-KIT_572_punch_left01_poses,6.9,48,0.96,0.1391,False,gravity,0.7049,0.2114,0.2961,0.2817,0.64348
+sweep_delay_2,200,heldout.pkl,,,,2,False,2,0-KIT_572_punch_left04_poses,7.3,79,1.58,0.2164,False,gravity,-0.2092,-0.7004,0.32608,0.23788,0.57215
+sweep_delay_2,200,heldout.pkl,,,,2,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,60,1.2,0.5143,False,gravity,-0.5221,-0.7306,0.24114,0.16556,0.69535
+sweep_delay_2,200,heldout.pkl,,,,2,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,50,1.0,0.3659,False,gravity,-0.7274,-0.2108,0.20845,0.19073,0.4375
+sweep_delay_2,200,heldout.pkl,,,,2,False,5,0-KIT_442_Punch01_poses,6.4,64,1.28,0.2,False,gravity,0.7363,0.3111,0.26726,0.19664,0.66286
+sweep_delay_2,200,heldout.pkl,,,,2,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,80,1.6,0.6316,False,gravity,-0.7078,0.4677,0.24189,0.14085,0.74114
+sweep_delay_2,200,heldout.pkl,,,,2,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,64,1.28,0.526,False,gravity,-0.7064,0.344,0.23557,0.15014,0.64276
+sweep_delay_2,200,heldout.pkl,,,,2,False,8,0-KIT_572_punch_right01_poses,5.233,59,1.18,0.2255,False,gravity,0.7097,0.5423,0.32941,0.24796,0.82829
+sweep_delay_3,200,heldout.pkl,,,,3,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,78,1.56,0.5571,False,gravity,-0.5926,0.7619,0.3098,0.15135,1.04494
+sweep_delay_3,200,heldout.pkl,,,,3,False,1,0-KIT_572_punch_left01_poses,6.9,75,1.5,0.2174,False,gravity,0.705,-0.4512,0.3184,0.17745,0.90505
+sweep_delay_3,200,heldout.pkl,,,,3,False,2,0-KIT_572_punch_left04_poses,7.3,60,1.2,0.1644,False,gravity,0.7002,0.2158,0.2945,0.21708,0.71068
+sweep_delay_3,200,heldout.pkl,,,,3,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,58,1.16,0.4971,False,gravity,-0.7316,-0.1951,0.20652,0.16171,0.46189
+sweep_delay_3,200,heldout.pkl,,,,3,False,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,70,1.4,0.5122,False,gravity,-0.7337,-0.6268,0.20202,0.12854,0.71111
+sweep_delay_3,200,heldout.pkl,,,,3,False,5,0-KIT_442_Punch01_poses,6.4,77,1.54,0.2406,False,gravity,0.7176,-0.3359,0.31598,0.17061,0.88158
+sweep_delay_3,200,heldout.pkl,,,,3,False,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,65,1.3,0.5132,False,gravity,-0.702,-0.1061,0.20524,0.15033,0.45985
+sweep_delay_3,200,heldout.pkl,,,,3,False,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,55,1.1,0.4521,False,gravity,-0.7043,-0.4109,0.23458,0.1855,0.58678
+sweep_delay_3,200,heldout.pkl,,,,3,False,8,0-KIT_572_punch_right01_poses,5.233,79,1.58,0.3019,False,gravity,0.7259,0.1496,0.29062,0.18828,0.76129
+sweep_rfi_on,200,heldout.pkl,,,,,True,0,0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,2.8,77,1.54,0.55,False,gravity,-0.357,0.7242,0.31056,0.16375,0.94512
+sweep_rfi_on,200,heldout.pkl,,,,,True,1,0-KIT_572_punch_left01_poses,6.9,84,1.68,0.2435,False,gravity,-0.564,-0.724,0.27682,0.16041,0.86456
+sweep_rfi_on,200,heldout.pkl,,,,,True,2,0-KIT_572_punch_left04_poses,7.3,70,1.4,0.1918,False,gravity,0.7219,0.1956,0.28439,0.17633,0.80967
+sweep_rfi_on,200,heldout.pkl,,,,,True,3,0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,2.333,52,1.04,0.4457,False,gravity,-0.7298,0.2018,0.23356,0.19905,0.55812
+sweep_rfi_on,200,heldout.pkl,,,,,True,4,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,65,1.3,0.4756,False,gravity,0.7119,0.3608,0.25799,0.16549,0.7179
+sweep_rfi_on,200,heldout.pkl,,,,,True,5,0-KIT_442_Punch01_poses,6.4,81,1.62,0.2531,False,gravity,0.5657,-0.7124,0.39115,0.21077,1.02935
+sweep_rfi_on,200,heldout.pkl,,,,,True,6,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,49,0.98,0.3868,False,gravity,-0.7483,-0.3332,0.17624,0.16141,0.43752
+sweep_rfi_on,200,heldout.pkl,,,,,True,7,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,45,0.9,0.3699,False,gravity,-0.7601,-0.1357,0.21011,,0.44148
+sweep_rfi_on,200,heldout.pkl,,,,,True,8,0-KIT_572_punch_right01_poses,5.233,63,1.26,0.2408,False,gravity,-0.7233,-0.5305,0.25467,0.16535,0.75152
+ood_ck200,200,ood.pkl,,,,,False,0,OOD_stand_still,3.967,52,1.04,0.2622,False,gravity,-0.7259,-0.0858,0.17581,0.16372,0.29141
+ood_ck200,200,ood.pkl,,,,,False,1,OOD_arms_up,4.967,81,1.62,0.3262,False,gravity,-0.2473,0.7277,0.30592,0.16235,0.94972
+ood_ck200,200,ood.pkl,,,,,False,2,OOD_arms_side,4.967,74,1.48,0.298,False,gravity,0.1393,0.731,0.30165,0.17437,0.88295
+ood_ck200,200,ood.pkl,,,,,False,3,OOD_torso_twist,4.967,61,1.22,0.2456,False,gravity,-0.7075,-0.0035,0.20542,0.15384,0.49847
+ood_ck200,200,ood.pkl,,,,,False,4,OOD_wave_right,4.967,73,1.46,0.294,False,gravity,0.1214,0.7086,0.30468,0.17464,0.81614
+ood_ck200,200,ood.pkl,,,,,False,5,OOD_speed2x_0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses,1.4,71,1.42,1.0,True,completed,-0.164,0.2834,0.21575,0.16127,0.44583
+ood_ck200,200,ood.pkl,,,,,False,6,OOD_speed2x_0-KIT_572_punch_left01_poses,3.45,58,1.16,0.3362,False,gravity,-0.7117,-0.0808,0.24814,0.18972,0.60793
+ood_ck200,200,ood.pkl,,,,,False,7,OOD_speed2x_0-KIT_572_punch_left04_poses,3.65,74,1.48,0.4055,False,gravity,0.7262,0.0366,0.27917,0.17105,0.75281
+ood_ck200,200,ood.pkl,,,,,False,8,OOD_speed2x_0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses,1.167,49,0.98,0.84,False,gravity,-0.7429,0.1753,0.19735,0.1803,0.48531

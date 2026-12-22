@@ -1,0 +1,12 @@
+# Repo goc bo qua logs/, output/, data/ va *.pkl. Nhom giu lai cac thu muc nay
+# vi do la du lieu, checkpoint va log minh chung cua bao cao.
+sync_mac_to_server.sh
+sync_server_to_mac.sh
+copy_log_to_run.sh
+notebooks/
+venv/
+wandb/
+__pycache__/
+*.pyc
+*.egg-info/
+*.out

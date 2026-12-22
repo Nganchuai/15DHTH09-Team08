@@ -1,0 +1,6 @@
+tag,checkpoint,motion_file,friction,mass_scale,pd_scale,delay,keep_rfi,motion_idx,motion_name,motion_len_s,n_samples,survived_s,survival_ratio,completed,cause,gx,gy,mpjpe_mean,mpjpe_first46,mpjpe_final
+test_ck200,200,test.pkl,,,,,False,0,0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses,2.733,77,1.54,0.5634,False,gravity,0.7084,0.3805,0.28439,0.15771,0.83841
+test_ck200,200,test.pkl,,,,,False,1,0-KIT_442_Punch01_poses,6.4,69,1.38,0.2156,False,gravity,-0.7272,-0.0559,0.2392,0.17258,0.59358
+test_ck200,200,test.pkl,,,,,False,2,0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses,2.533,73,1.46,0.5763,False,gravity,-0.3416,0.7061,0.31887,0.17542,0.90905
+test_ck200,200,test.pkl,,,,,False,3,0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses,2.433,51,1.02,0.4192,False,gravity,-0.4915,0.7277,0.31847,0.26441,0.91588
+test_ck200,200,test.pkl,,,,,False,4,0-KIT_572_punch_right01_poses,5.233,83,1.66,0.3172,False,gravity,0.7031,-0.2061,0.32605,0.18651,0.83067

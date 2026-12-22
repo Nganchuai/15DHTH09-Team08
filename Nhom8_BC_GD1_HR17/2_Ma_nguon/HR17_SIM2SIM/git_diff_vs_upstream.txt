@@ -1,0 +1,527 @@
+# Doi chieu goi ma nguon nhom 8 voi upstream LeCAR-Lab/human2humanoid
+# upstream commit: 750f1fa052641f0fde43669d50cb4e407dabe6c8 (Fri Feb 21 01:58:45 2025 -0500)
+# lenh: diff -r --strip-trailing-cr upstream project -x .git -x logs -x output -x '*.pyc' -x __pycache__ -x '*.egg-info'
+
+Only in project: HR17_DATA_SPLIT
+Only in project: HR17_KET_QUA
+Only in project: HR17_TIEN_DO_VA_KET_QUA.md
+Only in project: bieu_do_mo_phong.png
+Files ./legged_gym/legged_gym/cfg/config_teleop.yaml and project/legged_gym/legged_gym/cfg/config_teleop.yaml differ
+Files ./legged_gym/legged_gym/cfg/env/env_teleop.yaml and project/legged_gym/legged_gym/cfg/env/env_teleop.yaml differ
+Files ./legged_gym/legged_gym/cfg/motion/motion_teleop.yaml and project/legged_gym/legged_gym/cfg/motion/motion_teleop.yaml differ
+Files ./legged_gym/legged_gym/cfg/train/ppo_teleop.yaml and project/legged_gym/legged_gym/cfg/train/ppo_teleop.yaml differ
+Files ./legged_gym/legged_gym/envs/base/legged_robot.py and project/legged_gym/legged_gym/envs/base/legged_robot.py differ
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save_before_hr17_cause_debug
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save_before_hr17_gravity_values
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save_before_hr17_mpjpe
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save_before_hr17_termination
+Only in project/legged_gym/legged_gym/envs/base: legged_robot.py.save_before_terminal_fix
+Files ./legged_gym/legged_gym/envs/h1/h1_teleop_config.py and project/legged_gym/legged_gym/envs/h1/h1_teleop_config.py differ
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py.bak
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py.bak2
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py.save_before_hr17_cause_debug
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py.save_before_hr17_debug
+Only in project/legged_gym/legged_gym/scripts: evaluate_hr17.py.save_before_hr17_gravity_values
+Files ./legged_gym/legged_gym/scripts/play_hydra.py and project/legged_gym/legged_gym/scripts/play_hydra.py differ
+Only in project/legged_gym/legged_gym/scripts: play_hydra.py.bak
+Files ./legged_gym/legged_gym/scripts/train_hydra.py and project/legged_gym/legged_gym/scripts/train_hydra.py differ
+Files ./legged_gym/legged_gym/utils/logger.py and project/legged_gym/legged_gym/utils/logger.py differ
+
+=================== legged_gym/legged_gym/cfg/config_teleop.yaml
+--- upstream/legged_gym/legged_gym/cfg/config_teleop.yaml
++++ project/legged_gym/legged_gym/cfg/config_teleop.yaml
+@@ -10,7 +10,7 @@
+   - noise: noise_teleop
+   - normalization: normalization_teleop
+   - train: ppo_teleop
+-  - rewards: rewards_teleop
++  - rewards: rewards_teleop_omnih2o_teacher
+   - sim: sim_teleop
+   - terrain: terrain_teleop
+   - viewer: viewer_base
+@@ -32,7 +32,7 @@
+ im_dump: False
+ task: "h1:teleop"
+ load_run: ""
+-num_envs: 4096
++num_envs: 1
+ checkpoint: 0
+ 
+ joystick: False
+@@ -70,7 +70,7 @@
+   run:
+     dir: output/h1/${exp_name}
+ 
+-use_wandb: True
++use_wandb: False
+ 
+ 
+ ###### velocity estimation ########
+=================== legged_gym/legged_gym/cfg/env/env_teleop.yaml
+--- upstream/legged_gym/legged_gym/cfg/env/env_teleop.yaml
++++ project/legged_gym/legged_gym/cfg/env/env_teleop.yaml
+@@ -1,7 +1,7 @@
+ defaults:
+   - env_base
+ 
+-num_envs : 4096
++num_envs : 1
+ # num_observations : 88 # v-min2
+ # num_privileged_obs : 164 # v-min2
+ # num_observations : 624
+=================== legged_gym/legged_gym/cfg/motion/motion_teleop.yaml
+--- upstream/legged_gym/legged_gym/cfg/motion/motion_teleop.yaml
++++ project/legged_gym/legged_gym/cfg/motion/motion_teleop.yaml
+@@ -6,8 +6,8 @@
+ 
+ 
+ # motion_file : 'resources/motions/h1/amass_phc_filtered.pkl'
+-motion_file : 'resources/motions/h1/stable_punch.pkl'
+-skeleton_file : 'resources/robots/h1/xml/h1.xml'
++motion_file : '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/stable_punch.pkl'
++skeleton_file : '{LEGGED_GYM_ROOT_DIR}/resources/robots/h1/xml/h1.xml'
+ marker_file : 'resources/objects/Marker/traj_marker.urdf'
+ num_dof_pos_reference : 19
+ num_dof_vel_reference : 19
+=================== legged_gym/legged_gym/cfg/train/ppo_teleop.yaml
+--- upstream/legged_gym/legged_gym/cfg/train/ppo_teleop.yaml
++++ project/legged_gym/legged_gym/cfg/train/ppo_teleop.yaml
+@@ -31,7 +31,7 @@
+     action_smoothness_coef : 0.000 # 0.003
+     
+ runner:
+-    policy_class_name : 'ActorCritic'
++    policy_class_name: 'ActorCritic'
+     run_name : ''
+     experiment_name : 'h1:teleop'
+     max_iterations : 10000000
+=================== legged_gym/legged_gym/envs/h1/h1_teleop_config.py
+--- upstream/legged_gym/legged_gym/envs/h1/h1_teleop_config.py
++++ project/legged_gym/legged_gym/envs/h1/h1_teleop_config.py
+@@ -136,7 +136,7 @@
+         slope_treshold = 0.75 # slopes above this threshold will be corrected to vertical surfaces
+ 
+     class env(LeggedRobotCfg.env):
+-        num_envs = 4096
++        num_envs = 16
+         # num_observations = 88 # v-min2
+         # num_privileged_obs = 164 # v-min2
+         # num_observations = 624
+@@ -391,14 +391,14 @@
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/bent_slowalk.pkl'
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/walking_gesture_17.pkl'
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_and_stable_phc_filtered.pkl'
+-        # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_phc_filtered.pkl'
++        # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/stable_punch.pkl'
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_phc_filtered_shrinked800.pkl'
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_full.pkl'
+         # motion_file = "/hdd/zen/dev/copycat/h1_phc/data/h1/v2/singles/test.pkl"
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_phc_clean.pkl'
+         # motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_phc_clean_smooth.pkl'
+ 
+-        motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/amass_phc_filtered.pkl'
++        motion_file = '{LEGGED_GYM_ROOT_DIR}/resources/motions/h1/stable_punch.pkl'
+ 
+         skeleton_file = '{LEGGED_GYM_ROOT_DIR}/resources/robots/h1/xml/h1.xml'
+         marker_file = '{LEGGED_GYM_ROOT_DIR}/resources/objects/Marker/traj_marker.urdf'
+=================== legged_gym/legged_gym/scripts/train_hydra.py
+--- upstream/legged_gym/legged_gym/scripts/train_hydra.py
++++ project/legged_gym/legged_gym/scripts/train_hydra.py
+@@ -26,7 +26,7 @@
+ @hydra.main(
+     version_base=None,
+     config_path="../cfg",
+-    config_name="config",
++    config_name="config_teleop",
+ )
+ def train(cfg_hydra: DictConfig) -> None:
+     cfg_hydra = EasyDict(OmegaConf.to_container(cfg_hydra, resolve=True))
+=================== legged_gym/legged_gym/scripts/play_hydra.py
+--- upstream/legged_gym/legged_gym/scripts/play_hydra.py
++++ project/legged_gym/legged_gym/scripts/play_hydra.py
+@@ -46,7 +46,7 @@
+ @hydra.main(
+     version_base=None,
+     config_path="../cfg",
+-    config_name="config_base",
++    config_name="config_teleop",
+ )
+ def play(cfg_hydra: DictConfig) -> None:
+     cfg_hydra = EasyDict(OmegaConf.to_container(cfg_hydra, resolve=True))
+@@ -177,18 +177,71 @@
+         listener = keyboard.Listener(on_press=on_press)
+         listener.start()
+ 
++
++    # ===== H2O EVALUATION DATA =====
++    import csv
++    import atexit
++
++    eval_dir = os.path.join(
++        LEGGED_GYM_ROOT_DIR, "logs", "h2o_evaluation"
++    )
++    os.makedirs(eval_dir, exist_ok=True)
++
++    eval_csv = os.path.join(eval_dir, "mpjpe.csv")
++    eval_file = open(eval_csv, "w", newline="")
++
++    atexit.register(eval_file.close)
++
++    eval_writer = csv.writer(eval_file)
++    eval_writer.writerow([
++        "frame",
++        "episode",
++        "motion_mpjpe"
++    ])
++    eval_file.flush()
++
++    eval_frame = 0
++    eval_episode = 0
++
++    print("H2O evaluation CSV created:", eval_csv, flush=True)
++
+     i = 0
+-    
++
+     while (not NOROSPY and not rospy.is_shutdown()) or (NOROSPY):
+-        # for i in range(1000*int(env.max_episode_length)):
++        # for i in range(1000*int(env.max_episode_length))
+ 
+-        # obs[:, -19:] = 0 # will destroy the performance
+-        
+         actions = policy(obs.detach())
+-        
+-        # print(torch.sum(torch.square(env.projected_gravity[:, :2]), dim=1))
+         obs, _, rews, dones, infos = env.step(actions.detach())
+ 
++        # Ghi MPJPE
++        if "mpjpe" in infos:
++            mpjpe_values = infos["mpjpe"]
++
++            if torch.is_tensor(mpjpe_values):
++                mpjpe_values = (
++                    mpjpe_values.detach()
++                    .cpu()
++                    .reshape(-1)
++                    .tolist()
++                )
++
++            if not isinstance(mpjpe_values, (list, tuple)):
++                mpjpe_values = [mpjpe_values]
++
++            for value in mpjpe_values:
++                eval_writer.writerow([
++                    eval_frame,
++                    eval_episode,
++                    float(value)
++                ])
++                eval_frame += 1
++
++            eval_file.flush()
++
++        if torch.is_tensor(dones):
++            if dones.any():
++                eval_episode += 1
++            
+         if env_cfg.motion.realtime_vr_keypoints:
+             avpposeinfo.check()
+             keypoints_pos = avpposeinfo.avp_pose.copy()
+=================== legged_gym/legged_gym/utils/logger.py
+--- upstream/legged_gym/legged_gym/utils/logger.py
++++ project/legged_gym/legged_gym/utils/logger.py
+@@ -66,68 +66,119 @@
+         self.plot_process = Process(target=self._plot)
+         self.plot_process.start()
+ 
++
+     def _plot(self):
+         nb_rows = 3
+         nb_cols = 3
+-        fig, axs = plt.subplots(nb_rows, nb_cols)
++
++        # Tang kich thuoc va do phan giai anh
++        fig, axs = plt.subplots(
++            nb_rows,
++            nb_cols,
++            figsize=(22, 16),
++            dpi=150
++        )
++
+         for key, value in self.state_log.items():
+-            time = np.linspace(0, len(value)*self.dt, len(value))
++            time = np.linspace(0, len(value) * self.dt, len(value))
+             break
+-        log= self.state_log
+-        # plot joint targets and measured positions
++
++        log = self.state_log
++
++        # 1. Joint targets and measured positions
+         a = axs[1, 0]
+-        if log["dof_pos"]: a.plot(time, log["dof_pos"], label='measured')
+-        if log["dof_pos_target"]: a.plot(time, log["dof_pos_target"], label='target')
+-        a.set(xlabel='time [s]', ylabel='Position [rad]', title='DOF Position')
+-        a.legend()
+-        # plot joint velocity
++        if log["dof_pos"]:
++            a.plot(time, log["dof_pos"], label='Measured')
++        if log["dof_pos_target"]:
++            a.plot(time, log["dof_pos_target"], label='Target')
++        a.set(xlabel='Time [s]', ylabel='Position [rad]', title='DOF Position')
++        a.legend(fontsize=8)
++
++        # 2. Joint velocity
+         a = axs[1, 1]
+-        if log["dof_vel"]: a.plot(time, log["dof_vel"], label='measured')
+-        if log["dof_vel_target"]: a.plot(time, log["dof_vel_target"], label='target')
+-        a.set(xlabel='time [s]', ylabel='Velocity [rad/s]', title='Joint Velocity')
+-        a.legend()
+-        # plot base vel x
++        if log["dof_vel"]:
++            a.plot(time, log["dof_vel"], label='Measured')
++        if log["dof_vel_target"]:
++            a.plot(time, log["dof_vel_target"], label='Target')
++        a.set(xlabel='Time [s]', ylabel='Velocity [rad/s]', title='Joint Velocity')
++        a.legend(fontsize=8)
++
++        # 3. Base velocity x
+         a = axs[0, 0]
+-        if log["base_vel_x"]: a.plot(time, log["base_vel_x"], label='measured')
+-        if log["command_x"]: a.plot(time, log["command_x"], label='commanded')
+-        a.set(xlabel='time [s]', ylabel='base lin vel [m/s]', title='Base velocity x')
+-        a.legend()
+-        # plot base vel y
++        if log["base_vel_x"]:
++            a.plot(time, log["base_vel_x"], label='Measured')
++        if log["command_x"]:
++            a.plot(time, log["command_x"], label='Commanded')
++        a.set(xlabel='Time [s]', ylabel='Base lin vel [m/s]', title='Base Velocity X')
++        a.legend(fontsize=8)
++
++        # 4. Base velocity y
+         a = axs[0, 1]
+-        if log["base_vel_y"]: a.plot(time, log["base_vel_y"], label='measured')
+-        if log["command_y"]: a.plot(time, log["command_y"], label='commanded')
+-        a.set(xlabel='time [s]', ylabel='base lin vel [m/s]', title='Base velocity y')
+-        a.legend()
+-        # plot base vel yaw
++        if log["base_vel_y"]:
++            a.plot(time, log["base_vel_y"], label='Measured')
++        if log["command_y"]:
++            a.plot(time, log["command_y"], label='Commanded')
++        a.set(xlabel='Time [s]', ylabel='Base lin vel [m/s]', title='Base Velocity Y')
++        a.legend(fontsize=8)
++
++        # 5. Base velocity yaw
+         a = axs[0, 2]
+-        if log["base_vel_yaw"]: a.plot(time, log["base_vel_yaw"], label='measured')
+-        if log["command_yaw"]: a.plot(time, log["command_yaw"], label='commanded')
+-        a.set(xlabel='time [s]', ylabel='base ang vel [rad/s]', title='Base velocity yaw')
+-        a.legend()
+-        # plot base vel z
++        if log["base_vel_yaw"]:
++            a.plot(time, log["base_vel_yaw"], label='Measured')
++        if log["command_yaw"]:
++            a.plot(time, log["command_yaw"], label='Commanded')
++        a.set(xlabel='Time [s]', ylabel='Base ang vel [rad/s]', title='Base Velocity Yaw')
++        a.legend(fontsize=8)
++
++        # 6. Base velocity z
+         a = axs[1, 2]
+-        if log["base_vel_z"]: a.plot(time, log["base_vel_z"], label='measured')
+-        a.set(xlabel='time [s]', ylabel='base lin vel [m/s]', title='Base velocity z')
+-        a.legend()
+-        # plot contact forces
++        if log["base_vel_z"]:
++            a.plot(time, log["base_vel_z"], label='Measured')
++        a.set(xlabel='Time [s]', ylabel='Base lin vel [m/s]', title='Base Velocity Z')
++        a.legend(fontsize=8)
++
++        # 7. Contact forces
+         a = axs[2, 0]
+         if log["contact_forces_z"]:
+             forces = np.array(log["contact_forces_z"])
+             for i in range(forces.shape[1]):
+-                a.plot(time, forces[:, i], label=f'force {i}')
+-        a.set(xlabel='time [s]', ylabel='Forces z [N]', title='Vertical Contact forces')
+-        a.legend()
+-        # plot torque/vel curves
++                a.plot(time, forces[:, i], label=f'Force {i}')
++        a.set(xlabel='Time [s]', ylabel='Force Z [N]', title='Vertical Contact Forces')
++        a.legend(fontsize=8)
++
++        # 8. Torque/velocity curves
+         a = axs[2, 1]
+-        if log["dof_vel"]!=[] and log["dof_torque"]!=[]: a.plot(log["dof_vel"], log["dof_torque"], 'x', label='measured')
+-        a.set(xlabel='Joint vel [rad/s]', ylabel='Joint Torque [Nm]', title='Torque/velocity curves')
+-        a.legend()
+-        # plot torques
++        if log["dof_vel"] != [] and log["dof_torque"] != []:
++            a.plot(log["dof_vel"], log["dof_torque"], 'x', label='Measured')
++        a.set(xlabel='Joint vel [rad/s]', ylabel='Joint torque [Nm]',
++              title='Torque / Velocity Curves')
++        a.legend(fontsize=8)
++
++        # 9. Torques
+         a = axs[2, 2]
+-        if log["dof_torque"]!=[]: a.plot(time, log["dof_torque"], label='measured')
+-        a.set(xlabel='time [s]', ylabel='Joint Torque [Nm]', title='Torque')
+-        a.legend()
++        if log["dof_torque"] != []:
++            a.plot(time, log["dof_torque"], label='Measured')
++        a.set(xlabel='Time [s]', ylabel='Joint torque [Nm]', title='Torque')
++        a.legend(fontsize=8)
++
++        # Improve spacing and readability
++        for ax in axs.flat:
++            ax.tick_params(axis='both', labelsize=8)
++            ax.title.set_fontsize(11)
++            ax.xaxis.label.set_size(9)
++            ax.yaxis.label.set_size(9)
++            ax.grid(True, alpha=0.3)
++
++        fig.suptitle('H2O - H1 Simulation Monitoring', fontsize=16)
++        fig.tight_layout(rect=[0, 0, 1, 0.97], h_pad=3.0, w_pad=2.5)
++
++        # Save high-resolution figure
++        output_path = "bieu_do_mo_phong.png"
++        fig.savefig(output_path, dpi=300, bbox_inches='tight')
++        print(f"Saved simulation plots to: {output_path}", flush=True)
++
+         plt.show()
++        plt.close(fig)
+ 
+     def print_rewards(self):
+         print("Average rewards per second:")
+=================== legged_gym/legged_gym/envs/base/legged_robot.py
+--- upstream/legged_gym/legged_gym/envs/base/legged_robot.py
++++ project/legged_gym/legged_gym/envs/base/legged_robot.py
+@@ -310,7 +310,7 @@
+     def post_physics_step(self):
+         """ check terminations, compute observations and rewards
+             calls self._post_physics_step_callback() for common computations 
+-            calls self._draw_debug_vis()bvfdevrrndvetti
++            calls self._draw_debug_vis()
+             if needed
+         """
+         self.gym.refresh_actor_root_state_tensor(self.sim)
+@@ -333,13 +333,35 @@
+         self.base_ang_vel[:] = quat_rotate_inverse(self._rigid_body_rot[:, 11, :], self._rigid_body_ang_vel[:, 11, :])
+         
+ 
+-        self.projected_gravity[:] = quat_rotate_inverse(self._rigid_body_rot[:, 11, :], self.clear)
++        self.projected_gravity[:] = quat_rotate_inverse(self._rigid_body_rot[:, 11, :], self.gravity_vec)
+ 
+         self._post_physics_step_callback()
+         # compute observations, rewards, resets, ...
+         self.check_termination()
+         self.compute_reward()
+-        
++        if self.cfg.env.im_eval:
++            offset = self.env_origins + self.env_origins_init_3Doffset
++            time = (self.episode_length_buf) * self.dt + self.motion_start_times
++
++            motion_res = self._get_state_from_motionlib_cache_trimesh(
++                self.motion_ids, time, offset=offset
++            )
++
++            ref_body_pos_extend = motion_res['rg_pos_t']
++            body_rot = self._rigid_body_rot
++            body_pos = self._rigid_body_pos
++
++            extend_curr_pos = torch_utils.my_quat_rotate(
++                body_rot[:, self.extend_body_parent_ids].reshape(-1, 4),
++                self.extend_body_pos.reshape(-1, 3)
++            ).view(self.num_envs, -1, 3) + body_pos[:, self.extend_body_parent_ids]
++
++            body_pos_extend = torch.cat([body_pos, extend_curr_pos], dim=1)
++            diff_global_body_pos = ref_body_pos_extend - body_pos_extend
++
++            self.extras['mpjpe'] = diff_global_body_pos.norm(dim=-1).mean(dim=-1)
++            self.extras['body_pos'] = body_pos_extend.cpu().numpy()
++            self.extras['body_pos_gt'] = ref_body_pos_extend.cpu().numpy()
+         env_ids = self.reset_buf.nonzero(as_tuple=False).flatten()
+         self.reset_idx(env_ids)
+         
+@@ -354,25 +376,6 @@
+         if self.viewer and self.enable_viewer_sync and self.debug_viz:
+             self._draw_debug_vis()
+             
+-        if self.cfg.env.im_eval:
+-            offset = self.env_origins + self.env_origins_init_3Doffset
+-            time = (self.episode_length_buf) * self.dt + self.motion_start_times 
+-            # motion_res = self._get_state_from_motionlib_cache(self.motion_ids, time, offset)
+-            motion_res = self._get_state_from_motionlib_cache_trimesh(self.motion_ids, time, offset= offset)
+-
+-            ref_body_pos_extend = motion_res['rg_pos_t']
+-            
+-            body_rot = self._rigid_body_rot
+-            body_pos = self._rigid_body_pos
+-        
+-            extend_curr_pos = torch_utils.my_quat_rotate(body_rot[:, self.extend_body_parent_ids].reshape(-1, 4), self.extend_body_pos[:, ].reshape(-1, 3)).view(self.num_envs, -1, 3) + body_pos[:, self.extend_body_parent_ids]
+-            body_pos_extend = torch.cat([body_pos, extend_curr_pos], dim=1)
+-
+-            diff_global_body_pos = ref_body_pos_extend - body_pos_extend
+-            
+-            self.extras['mpjpe'] = (diff_global_body_pos).norm(dim=-1).mean(dim=-1)
+-            self.extras['body_pos'] = body_pos_extend.cpu().numpy()
+-            self.extras['body_pos_gt'] = ref_body_pos_extend.cpu().numpy()
+ 
+         
+     def begin_seq_motion_samples(self):
+@@ -386,6 +389,9 @@
+         """ Check if environments need to be reset
+         """
+         self.reset_buf = torch.any(torch.norm(self.contact_forces[:, self.termination_contact_indices, :], dim=-1) > 1., dim=1)
++        self.hr17_contact_termination = self.reset_buf.clone()
++        self.hr17_gravity_termination = torch.zeros_like(self.reset_buf)
++        self.hr17_ref_distance_termination = torch.zeros_like(self.reset_buf)
+ 
+         
+         # Termination for knee distance too close
+@@ -412,6 +418,14 @@
+             
+             # Termination for gravity in y-direction
+             self.reset_buf |= torch.any(torch.abs(self.projected_gravity[:, 1:2]) > self.cfg.asset.termination_scales.gravity_y, dim=1)
++            self.hr17_gravity_termination = (
++                (torch.abs(self.projected_gravity[:, 0]) > self.cfg.asset.termination_scales.gravity_x)
++                | (torch.abs(self.projected_gravity[:, 1]) > self.cfg.asset.termination_scales.gravity_y)
++            )
++            self.hr17_gravity_x = self.projected_gravity[:, 0].clone()
++            self.hr17_gravity_y = self.projected_gravity[:, 1].clone()
++            self.hr17_gravity_x_limit = self.cfg.asset.termination_scales.gravity_x
++            self.hr17_gravity_y_limit = self.cfg.asset.termination_scales.gravity_y
+ 
+         
+         # Termination for low height
+@@ -444,6 +458,7 @@
+                 if self.cfg.motion.teleop: 
+                     is_recovery = self._recovery_counter > 0 # give pushed robot time to recover
+                     reset_buf_teleop[is_recovery] = 0
++                self.hr17_ref_distance_termination = reset_buf_teleop.clone()
+                 self.reset_buf |= reset_buf_teleop
+                 
+             if self.cfg.asset.terminate_by_1time_motion:
+@@ -453,6 +468,12 @@
+         else:
+             self.time_out_buf = self.episode_length_buf > self.max_episode_length # no terminal reward for time-outs
+         
++        # HR17: Luu thong tin termination truoc khi reset
++        if self.cfg.env.im_eval:
++            self.hr17_early_termination = self.reset_buf.clone()
++            self.hr17_motion_timeout = self.time_out_buf.clone()
++            self.hr17_termination_step = self.episode_length_buf.clone()
++
+         self.reset_buf |= self.time_out_buf
+         # if self.cfg.motion.teleop: 
+         #     is_recovery = self._recovery_counter > 0 # give pushed robot time to recover
+@@ -2989,6 +3010,7 @@
+ 
+         # save body names from the asset
+         body_names = self.gym.get_asset_rigid_body_names(robot_asset)
++        print("========== H1 ISAAC GYM BODY NAMES ==========", body_names)
+         self.dof_names = self.gym.get_asset_dof_names(robot_asset)
+         # import pdb; pdb.set_trace()
+         self.num_bodies = len(body_names)

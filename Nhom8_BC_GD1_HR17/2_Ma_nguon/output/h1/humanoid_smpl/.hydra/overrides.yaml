@@ -1,0 +1,3 @@
+- motion.motion_file=/mnt/c/Users/TRONGNGAN/Downloads/human2humanoid-main/human2humanoid-main/HR17_DATA_SPLIT/validation.pkl
+- load_run=26_11_16_17-27-39_
+- checkpoint=200

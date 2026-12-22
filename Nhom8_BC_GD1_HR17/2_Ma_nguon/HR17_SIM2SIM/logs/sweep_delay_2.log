@@ -1,0 +1,150 @@
+Importing module 'gym_38' (/home/trongngan08/IsaacGym/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /home/trongngan08/IsaacGym/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 2.4.1+cu121
+Device count 1
+/home/trongngan08/IsaacGym/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /home/trongngan08/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file /home/trongngan08/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+2026-12-15 00:55:24,360 - INFO - logger - logger initialized
+MOVING MOTION DATA TO GPU, USING CACHE: False
+MOVING MOTION DATA TO GPU, USING CACHE: False
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+Setting seed: 1
+generating randomized terrains 0 / 200     generating randomized terrains 1 / 200     generating randomized terrains 2 / 200     generating randomized terrains 3 / 200     generating randomized terrains 4 / 200     generating randomized terrains 5 / 200     generating randomized terrains 6 / 200     generating randomized terrains 7 / 200     generating randomized terrains 8 / 200     generating randomized terrains 9 / 200     generating randomized terrains 10 / 200     generating randomized terrains 11 / 200     generating randomized terrains 12 / 200     generating randomized terrains 13 / 200     generating randomized terrains 14 / 200     generating randomized terrains 15 / 200     generating randomized terrains 16 / 200     generating randomized terrains 17 / 200     generating randomized terrains 18 / 200     generating randomized terrains 19 / 200     generating randomized terrains 20 / 200     generating randomized terrains 21 / 200     generating randomized terrains 22 / 200     generating randomized terrains 23 / 200     generating randomized terrains 24 / 200     generating randomized terrains 25 / 200     generating randomized terrains 26 / 200     generating randomized terrains 27 / 200     generating randomized terrains 28 / 200     generating randomized terrains 29 / 200     generating randomized terrains 30 / 200     generating randomized terrains 31 / 200     generating randomized terrains 32 / 200     generating randomized terrains 33 / 200     generating randomized terrains 34 / 200     generating randomized terrains 35 / 200     generating randomized terrains 36 / 200     generating randomized terrains 37 / 200     generating randomized terrains 38 / 200     generating randomized terrains 39 / 200     generating randomized terrains 40 / 200     generating randomized terrains 41 / 200     generating randomized terrains 42 / 200     generating randomized terrains 43 / 200     generating randomized terrains 44 / 200     generating randomized terrains 45 / 200     generating randomized terrains 46 / 200     generating randomized terrains 47 / 200     generating randomized terrains 48 / 200     generating randomized terrains 49 / 200     generating randomized terrains 50 / 200     generating randomized terrains 51 / 200     generating randomized terrains 52 / 200     generating randomized terrains 53 / 200     generating randomized terrains 54 / 200     generating randomized terrains 55 / 200     generating randomized terrains 56 / 200     generating randomized terrains 57 / 200     generating randomized terrains 58 / 200     generating randomized terrains 59 / 200     generating randomized terrains 60 / 200     generating randomized terrains 61 / 200     generating randomized terrains 62 / 200     generating randomized terrains 63 / 200     generating randomized terrains 64 / 200     generating randomized terrains 65 / 200     generating randomized terrains 66 / 200     generating randomized terrains 67 / 200     generating randomized terrains 68 / 200     generating randomized terrains 69 / 200     generating randomized terrains 70 / 200     generating randomized terrains 71 / 200     generating randomized terrains 72 / 200     generating randomized terrains 73 / 200     generating randomized terrains 74 / 200     generating randomized terrains 75 / 200     generating randomized terrains 76 / 200     generating randomized terrains 77 / 200     generating randomized terrains 78 / 200     generating randomized terrains 79 / 200     generating randomized terrains 80 / 200     generating randomized terrains 81 / 200     generating randomized terrains 82 / 200     generating randomized terrains 83 / 200     generating randomized terrains 84 / 200     generating randomized terrains 85 / 200     generating randomized terrains 86 / 200     generating randomized terrains 87 / 200     generating randomized terrains 88 / 200     generating randomized terrains 89 / 200     generating randomized terrains 90 / 200     generating randomized terrains 91 / 200     generating randomized terrains 92 / 200     generating randomized terrains 93 / 200     generating randomized terrains 94 / 200     generating randomized terrains 95 / 200     generating randomized terrains 96 / 200     generating randomized terrains 97 / 200     generating randomized terrains 98 / 200     generating randomized terrains 99 / 200     generating randomized terrains 100 / 200     generating randomized terrains 101 / 200     generating randomized terrains 102 / 200     generating randomized terrains 103 / 200     generating randomized terrains 104 / 200     generating randomized terrains 105 / 200     generating randomized terrains 106 / 200     generating randomized terrains 107 / 200     generating randomized terrains 108 / 200     generating randomized terrains 109 / 200     generating randomized terrains 110 / 200     generating randomized terrains 111 / 200     generating randomized terrains 112 / 200     generating randomized terrains 113 / 200     generating randomized terrains 114 / 200     generating randomized terrains 115 / 200     generating randomized terrains 116 / 200     generating randomized terrains 117 / 200     generating randomized terrains 118 / 200     generating randomized terrains 119 / 200     generating randomized terrains 120 / 200     generating randomized terrains 121 / 200     generating randomized terrains 122 / 200     generating randomized terrains 123 / 200     generating randomized terrains 124 / 200     generating randomized terrains 125 / 200     generating randomized terrains 126 / 200     generating randomized terrains 127 / 200     generating randomized terrains 128 / 200     generating randomized terrains 129 / 200     generating randomized terrains 130 / 200     generating randomized terrains 131 / 200     generating randomized terrains 132 / 200     generating randomized terrains 133 / 200     generating randomized terrains 134 / 200     generating randomized terrains 135 / 200     generating randomized terrains 136 / 200     generating randomized terrains 137 / 200     generating randomized terrains 138 / 200     generating randomized terrains 139 / 200     generating randomized terrains 140 / 200     generating randomized terrains 141 / 200     generating randomized terrains 142 / 200     generating randomized terrains 143 / 200     generating randomized terrains 144 / 200     generating randomized terrains 145 / 200     generating randomized terrains 146 / 200     generating randomized terrains 147 / 200     generating randomized terrains 148 / 200     generating randomized terrains 149 / 200     generating randomized terrains 150 / 200     generating randomized terrains 151 / 200     generating randomized terrains 152 / 200     generating randomized terrains 153 / 200     generating randomized terrains 154 / 200     generating randomized terrains 155 / 200     generating randomized terrains 156 / 200     generating randomized terrains 157 / 200     generating randomized terrains 158 / 200     generating randomized terrains 159 / 200     generating randomized terrains 160 / 200     generating randomized terrains 161 / 200     generating randomized terrains 162 / 200     generating randomized terrains 163 / 200     generating randomized terrains 164 / 200     generating randomized terrains 165 / 200     generating randomized terrains 166 / 200     generating randomized terrains 167 / 200     generating randomized terrains 168 / 200     generating randomized terrains 169 / 200     generating randomized terrains 170 / 200     generating randomized terrains 171 / 200     generating randomized terrains 172 / 200     generating randomized terrains 173 / 200     generating randomized terrains 174 / 200     generating randomized terrains 175 / 200     generating randomized terrains 176 / 200     generating randomized terrains 177 / 200     generating randomized terrains 178 / 200     generating randomized terrains 179 / 200     generating randomized terrains 180 / 200     generating randomized terrains 181 / 200     generating randomized terrains 182 / 200     generating randomized terrains 183 / 200     generating randomized terrains 184 / 200     generating randomized terrains 185 / 200     generating randomized terrains 186 / 200     generating randomized terrains 187 / 200     generating randomized terrains 188 / 200     generating randomized terrains 189 / 200     generating randomized terrains 190 / 200     generating randomized terrains 191 / 200     generating randomized terrains 192 / 200     generating randomized terrains 193 / 200     generating randomized terrains 194 / 200     generating randomized terrains 195 / 200     generating randomized terrains 196 / 200     generating randomized terrains 197 / 200     generating randomized terrains 198 / 200     generating randomized terrains 199 / 200     
+ generated all randomized terrains!
+========== H1 ISAAC GYM BODY NAMES ========== ['pelvis', 'left_hip_yaw_link', 'left_hip_roll_link', 'left_hip_pitch_link', 'left_knee_link', 'left_ankle_link', 'right_hip_yaw_link', 'right_hip_roll_link', 'right_hip_pitch_link', 'right_knee_link', 'right_ankle_link', 'torso_link', 'left_shoulder_pitch_link', 'left_shoulder_roll_link', 'left_shoulder_yaw_link', 'left_elbow_link', 'right_shoulder_pitch_link', 'right_shoulder_roll_link', 'right_shoulder_yaw_link', 'right_elbow_link']
+terminate by ['pelvis', 'left_shoulder_pitch_link', 'left_shoulder_roll_link', 'left_shoulder_yaw_link', 'right_shoulder_pitch_link', 'right_shoulder_roll_link', 'right_shoulder_yaw_link', 'left_hip_yaw_link', 'left_hip_roll_link', 'left_hip_pitch_link', 'right_hip_yaw_link', 'right_hip_roll_link', 'right_hip_pitch_link', 'left_knee_link', 'right_knee_link']
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([0], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses
+*********************************************************************************
+
+/home/trongngan08/miniconda3/envs/omnih2o/lib/python3.8/site-packages/torch/functional.py:513: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3609.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2978.91it/s]Loaded 1 motions with a total length of 2.800s and 85 frames.
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([0], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 10010.27it/s]Loaded 1 motions with a total length of 2.800s and 85 frames.
+'train_cfg' provided -> Ignoring 'name=h1:teleop'
+ActorCritic.__init__ got unexpected arguments, which will be ignored: ['rnn_type', 'self_obs_size']
+Actor MLP: Sequential(
+  (0): Linear(in_features=138, out_features=512, bias=True)
+  (1): ELU(alpha=1.0)
+  (2): Linear(in_features=512, out_features=256, bias=True)
+  (3): ELU(alpha=1.0)
+  (4): Linear(in_features=256, out_features=128, bias=True)
+  (5): ELU(alpha=1.0)
+  (6): Linear(in_features=128, out_features=19, bias=True)
+)
+Critic MLP: Sequential(
+  (0): Linear(in_features=215, out_features=512, bias=True)
+  (1): ELU(alpha=1.0)
+  (2): Linear(in_features=512, out_features=256, bias=True)
+  (3): ELU(alpha=1.0)
+  (4): Linear(in_features=256, out_features=128, bias=True)
+  (5): ELU(alpha=1.0)
+  (6): Linear(in_features=128, out_features=1, bias=True)
+)
+Loading model from: /mnt/c/Users/TRONGNGAN/Downloads/human2humanoid-main/human2humanoid-main/legged_gym/logs/h1:teleop/26_11_16_17-27-39_/model_200.pt
+Loaded policy from:  /mnt/c/Users/TRONGNGAN/Downloads/human2humanoid-main/human2humanoid-main/legged_gym/logs/h1:teleop/26_11_16_17-27-39_/model_200.pt
+[HR17] sweep_delay_2 motion 1/9 0-ACCAD_Male2MartialArtsPunches_c3d_E2 -  Jab right_poses: contact, 1.34/2.80s, MPJPE mean 0.26991
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([1], device='cuda:0')
+0-KIT_572_punch_left01_poses
+*********************************************************************************
+
+
+/mnt/c/Users/TRONGNGAN/Downloads/human2humanoid-main/human2humanoid-main/rsl_rl/rsl_rl/runners/on_policy_runner.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  loaded_dict = torch.load(path, map_location=self.device)
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 5029.14it/s]Loaded 1 motions with a total length of 6.900s and 208 frames.
+[HR17] sweep_delay_2 motion 2/9 0-KIT_572_punch_left01_poses: gravity, 0.96/6.90s, MPJPE mean 0.2961
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([2], device='cuda:0')
+0-KIT_572_punch_left04_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 10356.31it/s]Loaded 1 motions with a total length of 7.300s and 220 frames.
+[HR17] sweep_delay_2 motion 3/9 0-KIT_572_punch_left04_poses: gravity, 1.58/7.30s, MPJPE mean 0.32608
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([3], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 11305.40it/s]Loaded 1 motions with a total length of 2.333s and 71 frames.
+[HR17] sweep_delay_2 motion 4/9 0-ACCAD_Male2MartialArtsPunches_c3d_E11 - backfist left_poses: gravity, 1.20/2.33s, MPJPE mean 0.24114
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([4], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4369.07it/s]Loaded 1 motions with a total length of 2.733s and 83 frames.
+[HR17] sweep_delay_2 motion 5/9 0-ACCAD_Male2MartialArtsPunches_c3d_E9 - body hook left_poses: gravity, 1.00/2.73s, MPJPE mean 0.20845
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([5], device='cuda:0')
+0-KIT_442_Punch01_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 7371.36it/s]Loaded 1 motions with a total length of 6.400s and 193 frames.
+[HR17] sweep_delay_2 motion 6/9 0-KIT_442_Punch01_poses: gravity, 1.28/6.40s, MPJPE mean 0.26726
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([6], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 8355.19it/s]Loaded 1 motions with a total length of 2.533s and 77 frames.
+[HR17] sweep_delay_2 motion 7/9 0-ACCAD_Male2MartialArtsPunches_c3d_E8 - uppercut right_poses: gravity, 1.60/2.53s, MPJPE mean 0.24189
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([7], device='cuda:0')
+0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 11586.48it/s]Loaded 1 motions with a total length of 2.433s and 74 frames.
+[HR17] sweep_delay_2 motion 8/9 0-ACCAD_Male2MartialArtsPunches_c3d_E14 - body cross right_poses: gravity, 1.28/2.43s, MPJPE mean 0.23557
+
+****************************** Current motion keys ******************************
+Sampling motion: tensor([8], device='cuda:0')
+0-KIT_572_punch_right01_poses
+*********************************************************************************
+
+
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 10672.53it/s]Loaded 1 motions with a total length of 5.233s and 158 frames.
+[HR17] sweep_delay_2 motion 9/9 0-KIT_572_punch_right01_poses: gravity, 1.18/5.23s, MPJPE mean 0.32941
+[HR17] DONE sweep_delay_2 -> /mnt/c/Users/TRONGNGAN/Downloads/human2humanoid-main/human2humanoid-main/legged_gym/logs/h2o_evaluation/hr17_full/summary.csv
+
